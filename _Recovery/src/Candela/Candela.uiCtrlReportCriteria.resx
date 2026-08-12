@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="CancelButton.Image" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA5QQAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAIAAAACAIBgAAAHN6evQAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAB1kAAAdZAWp1gY0AAARbSURBVFhH
+xZd/UJN1HMefftHPK+rK5Ez/6SyV6y6t87outVRA87zESajUdXYHakKWAzWZ2/glQTKyAcnRkjOh
+23knJywZwRiNlhBDJ0axDKIY6RrWygaMwd59n2c/4Nme/cJbfe5ed3wfvs/7/d73+zzf5/ul3AXL
+5cdh1ufAqDmJIVVkGGioRs+n6VCL73PZOgsj+nSYOuzoOw3HhUo4uj+OCKC5eBzoOGqaaHh3udN8
+SL0Og02Y1JbAVJWC/oJ4/JS/NgLEwXgsEWNfZAHaIxhr4JuHJEkPUbhS1+XoKsOvpZtwMeNpXK1I
+xrXKbQzmmgxYVFKYTrzpuXYzDEt5DA61ELbGLBiEL4ooXJLB3ipGT+ZyTCgPAF+JnGgLAdsNMDVh
+BfrqyHXx9P9nie0cPQKFsBGv77KeU1PoLoe95TD6BCvYnY0dTvOZ9beRzGEVu1+4aHIAnZQEOAj9
+3mWXKejKXAFWTnciUwLHlMvVuxzANT3wTTFb2IWjTYir8p2wNb/HtK1kqM8XJWD481Rnn/ZcEqCM
+GQH92/4CWH52mQWoSRvQ3+T8Ra77JlsFqN31BEQvUfhwczQTRLLpAaadu/Y2jJxJDyFAr9zlEGKN
+jgA9Jxnzmp0LGTM3RRvuYbW/P/5qkADtecC4xaXMXRPjVvzxW7+r5axJuw01/FUss5w1t7La7798
+N+R7FsPadDBAgIEvXZLcRRsXboxmBBWlu5lrtrEbkGxdwDLzNs+Lu93z99nMZwIEGPqaEfVXnXVS
+j1Bx4hyMW//CUV6M5xrD6ltY7ZnmNMrs5wNNQT4w3On3DVDJsj1CJUnz8MHmuSxxb/Lio1ht2RsL
+YFMJgjyENLoK4E/2PNNVX5LmEctffy9L3Bux10iUvHI/rtdlhPgauqHfiBkPpVy8hSUaLtKkh8MM
+QEO/GYNtwJQd1ftWcwqHypF1d84igJvOUpQmz+MUDgV6SnrKeDcRgJAffweneCjoP0p06vwfAc7y
+l03r/NcB5HuWsHVmG8BQtd1nhQvGqbSFvlqzCfDLZzt8VrRgnEh9klMr7ADG2lQUJLBXtGDU7l7E
+7Au49MIOULH1UU4Tf9Cf5Cn1YU4thnADFK6/i9PIG/rb3yJcwewLuHQ8hBugvWANp+FMKlNiPFuw
+oPgLYBCs4r6BoBKt5DSmKU9+hNn3cd3HCb20d5MAje4AnRIybCIMFm8A/D04BG1hnI95aWI0/jmX
+ydnfL+eLAH0VRhWZ6N4Vq6XszYeGocklifbD3pxNNpn+9/46yUbPWnCM9yAs9e9w9vMLfdYYUIA+
+i/wuex3abfNllOmTFOG4gg+Hhh6acuDKGfL1a/TL9W9l+LE+DzZD4H6+KMmOqxUwnIZVcQCX9i6d
+UvNinqV6xbFRPxx6QWkmiUYb+ORhIqcXVU5EGFMKYK7eQQ4kS9G2Ze5+5nBKV29SbJT2tfn7dGmL
+ey+89ZSdgEjQlbrIqt3+WIuGNyfB6UxR/wJQVizfm73DVgAAAABJRU5ErkJgggs=</value></data><data name="btnAdvanceHelp.Image" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAawUAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAIAAAACAIBgAAAHN6evQAAAAEZ0FNQQAAsY8L/GEFAAAAIGNIUk0AAHomAACAhAAA
++gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAJcEhZcwAAB1kAAAdZAWp1gY0AAAThSURBVFhH
+tZcLUFRVGMc3K9NmNKemCSqprGkamnGopsle4/gCEXwxgA9QRoVmQJKGTFNAF5B3EOADwYhJkC2G
+VxK4iyuwvGGXWRdoQQV5p5GS8rAQln/3HLzbLnsuUMPemd/sDPud7//j3rP3nCPiLww0LcddTQr6
+FA3ovqwxCzcLNdBmZKI+ds2j2MkLd1QeuF03ipYfoatLxHhNrFnQ1cQBqpNAfTxGZUciJsO75Nbo
+Kh7V1SbgdvJOaI98jOZDK8zCtaCVGMjwxER5CMbkAfjttLOTCNezU6FJRX/qbqgP2ODPC54YzvHF
+cO7nem4kuUJ66H1ker2BtN1Lkb5vGQr830Fj3EYMZu83qhWE6zmY5Y2e+C14KDsMXUkQumI2KkXQ
+fKeZqI7BzUh73JN8BiiO69Ge3YZTrs/j+CqRIPFOS6BO2GI0bjomSoOgqwiDrkyMm+F2OhH3TJom
+KiPRGe2AkbwDtOih/CiyfK31IdEuS5ERtg8yyWlUyHIhlZyBJMoHce5v6Wtyv1iO8ZJAk0AmqpPQ
+KUJwI3g1DAQcMZLvh7ErAUhxf4k2DXNYjLyzYiiV9Whra0NfXx+lp6cHjY2NUKlUKEiLxokNi2g9
+kZ4oO8YONaThlLCA9OgK2ixm2ysoL75IQ1pbW/XhPN3d3fQ7gkKaizDHJXRcdaQtO9QQIYHfuQkY
+vGYeQtbNR1lRtj6gs7PTRICgVqv1NbKsFCoQvv4pPJAeYgfzCAnIvv6ANkk9vFnfmNDR0WES3tvb
+i4aGBqO6JN+Vj+6CHTuYR0jgew8r2uASN8kMGzc1NZkItLS0GNUQijIS6Pi0Pa+yg3mEBKIcnqYN
+qkplJs2JBJmI7e3taG5uNvmeUK2Q0/HfbFrEDuYREojcsJA2YDWfLWQ8gRnMIyQQt3kxHVwh/4XZ
+fCbqairp+Aj7BexgnpnmAHmWrICZkOf9QMef2f4CO5hHSKBcPDmLk/3WMgNmIj14Nx1fHPgRO5hH
+SKA/0wuh656AePU8lBZmMUOEIBM31G4hN/Yx/JGznx3MIyRA3oSXgz6h/0W0qxVqKxXMsKnU19Ug
+Ya8NHUcEWlN2sIN5phMga0GymyVtFuv2pv51LERVWTESPd+j9Twhax9HS/J2djhhOgFSMFT4JZJ2
+WNBmwdxr+bx4F0oKJEbBiku5kER66xeiqZA7cTVxq2k4YSYBAlmS8/1taCO+aYjtAoRvepZ+Goad
+2/WyUR0P+RtzrzAbAZ7+bB8UcWtEovNzRs2/3foMLh58F72ZnrSOPHdy6w1rCEyJ/yJgCFnrhwoP
+Cm48ppNQxjr+W/t/BWbDtXM7mRIE/V7BnAIEInHC9kmmRE0Ut1SbW4DQlb4HYXbzTQTIhufeldCp
+AhHcFtkRD+ZQgNCdsZcp0Zv3FRW4LiYCtdFqVEXgTprHnAsQpkqQDa+uMQ1jJWL8evhDnWikwD91
+QhEMXekx7rQSBCLDPSiOmDljoOgILgV+irIIe/ytzQa0EtzP8kGtx+tK0a1EF+v7mV6j43Lup1XH
+nd20F4C2n4H2ueYiuMMp0PoT/pIG0KOawtnSiZ4PVd5ve3RErB+9e34vhnL9MJzvbxYGc/xwizt/
+XuWOgAoXy8nDKX+Vu1hYV7lZpVR7LFNyt0ZjDqrdX1OXu76YWeZksWoyVST6B3vqqR9J8Vl5AAAA
+AElFTkSuQmCCCw==</value></data></root>

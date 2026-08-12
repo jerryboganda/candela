@@ -1,0 +1,2175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSources>
+    <DataSource Name="CandelaKELConnectionString">
+      <ConnectionProperties>
+        <ConnectString>Data Source=fariha\sqlexpress;Initial Catalog=junxion;User ID=sa;Password=lumensoft2003</ConnectString>
+        <DataProvider>SQL</DataProvider>
+      </ConnectionProperties>
+      <rd:DataSourceID>53114078-23a8-420f-a9b5-c86a99c3d375</rd:DataSourceID>
+    </DataSource>
+    <DataSource Name="junxionConnectionString">
+      <ConnectionProperties>
+        <ConnectString />
+        <DataProvider>SQL</DataProvider>
+      </ConnectionProperties>
+      <rd:DataSourceID>f11b6f1b-4133-4fb2-9b8a-65e4d753be78</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <BottomMargin>0.1in</BottomMargin>
+  <RightMargin>0.1in</RightMargin>
+  <PageWidth>3in</PageWidth>
+  <ReportParameters>
+    <ReportParameter Name="HideDetail">
+      <DataType>Boolean</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>HideDetail</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <rd:DrawGrid>true</rd:DrawGrid>
+  <InteractiveWidth>3in</InteractiveWidth>
+  <rd:SnapToGrid>true</rd:SnapToGrid>
+  <Body>
+    <ReportItems>
+      <Image Name="image1">
+        <Sizing>Fit</Sizing>
+        <Left>0.125in</Left>
+        <MIMEType>image/jpeg</MIMEType>
+        <Top>0.25in</Top>
+        <ZIndex>10</ZIndex>
+        <Width>2.75in</Width>
+        <Source>Embedded</Source>
+        <Style />
+        <Height>0.25in</Height>
+        <Value>chaseup_new</Value>
+      </Image>
+      <Textbox Name="textbox52">
+        <Left>0.125in</Left>
+        <Top>1.4in</Top>
+        <ZIndex>9</ZIndex>
+        <Width>0.5in</Width>
+        <Style>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>8pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.2in</Height>
+        <Value>Date:</Value>
+      </Textbox>
+      <Textbox Name="sale_date">
+        <Left>0.625in</Left>
+        <Top>1.39583in</Top>
+        <rd:DefaultName>sale_date</rd:DefaultName>
+        <ZIndex>8</ZIndex>
+        <Width>2.25031in</Width>
+        <Style>
+          <TextAlign>Left</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>7pt</FontSize>
+          <Format>dd-MMM-yyyy hh:mm:ss tt</Format>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.2in</Height>
+        <Value>=First(Fields!sale_date.Value)</Value>
+      </Textbox>
+      <Textbox Name="pos_code">
+        <Left>0.5in</Left>
+        <Top>0.94792in</Top>
+        <rd:DefaultName>pos_code</rd:DefaultName>
+        <ZIndex>7</ZIndex>
+        <Width>1in</Width>
+        <Style>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>8pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>=First(Fields!pos_code.Value)</Value>
+      </Textbox>
+      <Table Name="table1">
+        <Footer>
+          <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox3">
+                      <rd:DefaultName>textbox3</rd:DefaultName>
+                      <ZIndex>8</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>3</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox15">
+                      <rd:DefaultName>textbox15</rd:DefaultName>
+                      <ZIndex>7</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Gross Total:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox23">
+                      <rd:DefaultName>textbox23</rd:DefaultName>
+                      <ZIndex>6</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Sum(Fields!qty.Value),CInt(Fields!Round_Factor.Value))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox13">
+                      <ZIndex>5</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Sum((Fields!Unit_price.Value*Fields!qty.Value)),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.2in</Height>
+              <Visibility>
+                <Hidden>=Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox8">
+                      <rd:DefaultName>textbox8</rd:DefaultName>
+                      <ZIndex>12</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>3</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox9">
+                      <rd:DefaultName>textbox9</rd:DefaultName>
+                      <ZIndex>11</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox61">
+                      <rd:DefaultName>textbox61</rd:DefaultName>
+                      <ZIndex>10</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <Format>N</Format>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox33">
+                      <rd:DefaultName>textbox33</rd:DefaultName>
+                      <ZIndex>9</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <Format>N</Format>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.055in</Height>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox49">
+                      <rd:DefaultName>textbox49</rd:DefaultName>
+                      <ZIndex>15</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox50">
+                      <rd:DefaultName>textbox50</rd:DefaultName>
+                      <ZIndex>14</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Gross Total:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>3</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox31">
+                      <rd:DefaultName>textbox31</rd:DefaultName>
+                      <ZIndex>13</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Sum((Fields!Unit_price.Value*Fields!qty.Value)),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.2in</Height>
+              <Visibility>
+                <Hidden>= not Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="product_discount_amount">
+                      <rd:DefaultName>product_discount_amount</rd:DefaultName>
+                      <ZIndex>19</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox17">
+                      <rd:DefaultName>textbox17</rd:DefaultName>
+                      <ZIndex>18</ZIndex>
+                      <Style>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Discount:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox63">
+                      <rd:DefaultName>textbox63</rd:DefaultName>
+                      <ZIndex>17</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox19">
+                      <rd:DefaultName>textbox19</rd:DefaultName>
+                      <ZIndex>16</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Sum((Fields!product_discount_amount.Value)),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>= Sum((Fields!product_discount_amount.Value)) = 0</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox20">
+                      <rd:DefaultName>textbox20</rd:DefaultName>
+                      <ZIndex>22</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>3</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox22">
+                      <rd:DefaultName>textbox22</rd:DefaultName>
+                      <ZIndex>21</ZIndex>
+                      <Style>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Customer Disc:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="mem_discount_amount">
+                      <rd:DefaultName>mem_discount_amount</rd:DefaultName>
+                      <ZIndex>20</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(First(Fields!mem_discount_amount.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>= Fields!mem_discount_amount.Value = 0</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox25">
+                      <rd:DefaultName>textbox25</rd:DefaultName>
+                      <ZIndex>25</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>3</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox27">
+                      <rd:DefaultName>textbox27</rd:DefaultName>
+                      <ZIndex>24</ZIndex>
+                      <Style>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Adjustment:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="adjustment_amount">
+                      <rd:DefaultName>adjustment_amount</rd:DefaultName>
+                      <ZIndex>23</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(First(Fields!adjustment_amount.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>=Fields!adjustment_amount.Value=0</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox36">
+                      <rd:DefaultName>textbox36</rd:DefaultName>
+                      <ZIndex>29</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox24">
+                      <rd:DefaultName>textbox24</rd:DefaultName>
+                      <ZIndex>28</ZIndex>
+                      <Style>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Marketing Disc:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox66">
+                      <rd:DefaultName>textbox66</rd:DefaultName>
+                      <ZIndex>27</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="Mark_Discount">
+                      <rd:DefaultName>Mark_Discount</rd:DefaultName>
+                      <ZIndex>26</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(first(Fields!Mark_Discount.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>=Fields!Mark_Discount.Value=0</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox55">
+                      <rd:DefaultName>textbox55</rd:DefaultName>
+                      <ZIndex>34</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox56">
+                      <rd:DefaultName>textbox56</rd:DefaultName>
+                      <ZIndex>33</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox57">
+                      <rd:DefaultName>textbox57</rd:DefaultName>
+                      <ZIndex>32</ZIndex>
+                      <Style>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>VAT:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox67">
+                      <rd:DefaultName>textbox67</rd:DefaultName>
+                      <ZIndex>31</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox59">
+                      <rd:DefaultName>textbox59</rd:DefaultName>
+                      <ZIndex>30</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Sum(Fields!pro_vat.Value*Fields!qty.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>=sum(fields!pro_vat.Value) = 0</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="pro_vat">
+                      <rd:DefaultName>pro_vat</rd:DefaultName>
+                      <ZIndex>37</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox21">
+                      <rd:DefaultName>textbox21</rd:DefaultName>
+                      <ZIndex>36</ZIndex>
+                      <Style>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Net Total:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox58">
+                      <rd:DefaultName>textbox58</rd:DefaultName>
+                      <ZIndex>35</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(sum((Fields!Unit_price.Value*Fields!qty.Value)-(Fields!product_discount_amount.Value))+ first(fields!adjustment_amount.Value)-first(fields!Mark_Discount.value)- first(fields!mem_discount_amount.Value) + Sum(Fields!pro_vat.Value*Fields!qty.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox6">
+                      <rd:DefaultName>textbox6</rd:DefaultName>
+                      <ZIndex>40</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>None</Bottom>
+                        </BorderStyle>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>3</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox37">
+                      <ZIndex>39</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>None</Bottom>
+                        </BorderStyle>
+                        <TextAlign>Left</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Items Total:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox38">
+                      <rd:DefaultName>textbox38</rd:DefaultName>
+                      <ZIndex>38</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>None</Bottom>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Sum(Fields!qty.Value),CInt(Fields!Round_Factor.Value))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>true</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox39">
+                      <rd:DefaultName>textbox39</rd:DefaultName>
+                      <ZIndex>44</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>None</Bottom>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox45">
+                      <rd:DefaultName>textbox45</rd:DefaultName>
+                      <ZIndex>43</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>None</Bottom>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Cash:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox70">
+                      <rd:DefaultName>textbox70</rd:DefaultName>
+                      <ZIndex>42</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>None</Bottom>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="cust_cash">
+                      <rd:DefaultName>cust_cash</rd:DefaultName>
+                      <ZIndex>41</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>None</Bottom>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(first(Fields!cust_cash.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>=Sum(Fields!cust_cash.Value)=0</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox44">
+                      <rd:DefaultName>textbox44</rd:DefaultName>
+                      <ZIndex>48</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox40">
+                      <rd:DefaultName>textbox40</rd:DefaultName>
+                      <ZIndex>47</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Balance:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox71">
+                      <rd:DefaultName>textbox71</rd:DefaultName>
+                      <ZIndex>46</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="cust_bal">
+                      <rd:DefaultName>cust_bal</rd:DefaultName>
+                      <ZIndex>45</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(first(Fields!cust_bal.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.17in</Height>
+              <Visibility>
+                <Hidden>=Sum(Fields!cust_cash.Value)=0</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox35">
+                      <rd:DefaultName>textbox35</rd:DefaultName>
+                      <ZIndex>54</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox41">
+                      <rd:DefaultName>textbox41</rd:DefaultName>
+                      <ZIndex>53</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox42">
+                      <rd:DefaultName>textbox42</rd:DefaultName>
+                      <ZIndex>52</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox43">
+                      <rd:DefaultName>textbox43</rd:DefaultName>
+                      <ZIndex>51</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox72">
+                      <rd:DefaultName>textbox72</rd:DefaultName>
+                      <ZIndex>50</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox46">
+                      <rd:DefaultName>textbox46</rd:DefaultName>
+                      <ZIndex>49</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.03125in</Height>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>6</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="SalePerson">
+                      <rd:DefaultName>SalePerson</rd:DefaultName>
+                      <ZIndex>55</ZIndex>
+                      <Visibility>
+                        <Hidden>=Len(First(Fields!SalePerson.Value))&lt; 1</Hidden>
+                      </Visibility>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="Sales Person: "&amp; First(Fields!SalePerson.Value)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.24375in</Height>
+              <Visibility>
+                <Hidden>=Len(First(Fields!SalePerson.Value))&lt; 1</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox26">
+                      <rd:DefaultName>textbox26</rd:DefaultName>
+                      <ZIndex>58</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox51">
+                      <rd:DefaultName>textbox51</rd:DefaultName>
+                      <ZIndex>57</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>8pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Bill Details:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>3</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox62">
+                      <rd:DefaultName>textbox62</rd:DefaultName>
+                      <ZIndex>56</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>= First(Fields!Comments.Value)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.25in</Height>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>6</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="Footer_1">
+                      <rd:DefaultName>Footer_1</rd:DefaultName>
+                      <ZIndex>59</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=First(Fields!Footer_1.Value)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.25in</Height>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>6</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="Footer_2">
+                      <rd:DefaultName>Footer_2</rd:DefaultName>
+                      <ZIndex>60</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=First(Fields!Footer_2.Value)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.25in</Height>
+            </TableRow>
+          </TableRows>
+        </Footer>
+        <Left>0.125in</Left>
+        <DataSetName>CandelaKELDataSet_spSalesInvoiceNew</DataSetName>
+        <Top>1.59375in</Top>
+        <ZIndex>6</ZIndex>
+        <Width>2.65625in</Width>
+        <Details>
+          <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox12">
+                      <rd:DefaultName>textbox12</rd:DefaultName>
+                      <ZIndex>65</ZIndex>
+                      <Style>
+                        <TextAlign>Center</TextAlign>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="Product_code">
+                      <rd:DefaultName>Product_code</rd:DefaultName>
+                      <ZIndex>64</ZIndex>
+                      <Style>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <Value>=Fields!Product_code.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox10">
+                      <rd:DefaultName>textbox10</rd:DefaultName>
+                      <ZIndex>63</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Fields!Unit_price.Value,IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox18">
+                      <rd:DefaultName>textbox18</rd:DefaultName>
+                      <ZIndex>62</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Fields!qty.Value,CInt(Fields!Round_Factor.Value))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox5">
+                      <rd:DefaultName>textbox5</rd:DefaultName>
+                      <ZIndex>61</ZIndex>
+                      <Style>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=round(Fields!Unit_price.Value*Fields!qty.Value,IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.15in</Height>
+              <Visibility>
+                <Hidden>=Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox7">
+                      <rd:DefaultName>textbox7</rd:DefaultName>
+                      <ZIndex>4</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox14">
+                      <CanShrink>true</CanShrink>
+                      <rd:DefaultName>textbox14</rd:DefaultName>
+                      <ZIndex>3</ZIndex>
+                      <Style>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <Value>=Fields!item_name.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox34">
+                      <rd:DefaultName>textbox34</rd:DefaultName>
+                      <ZIndex>2</ZIndex>
+                      <Style>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox29">
+                      <rd:DefaultName>textbox29</rd:DefaultName>
+                      <ZIndex>1</ZIndex>
+                      <Style>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox30">
+                      <rd:DefaultName>textbox30</rd:DefaultName>
+                      <Style>
+                        <PaddingLeft>1pt</PaddingLeft>
+                        <PaddingBottom>1pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>1pt</PaddingRight>
+                        <PaddingTop>1pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.15in</Height>
+              <Visibility>
+                <Hidden>=Fields!Invoice_Product_Name.Value="False" or Fields!Print_Product_Code.Value="False" or Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+            </TableRow>
+          </TableRows>
+        </Details>
+        <Style>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>7pt</FontSize>
+        </Style>
+        <Header>
+          <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>6</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox53">
+                      <rd:DefaultName>textbox53</rd:DefaultName>
+                      <ZIndex>73</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="STN: " &amp; Fields!STN_no.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.25in</Height>
+              <Visibility>
+                <Hidden>= not Fields!Print_STN.Value</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>6</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox54">
+                      <rd:DefaultName>textbox54</rd:DefaultName>
+                      <ZIndex>72</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="NTN: " &amp; Fields!NTN_no.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.25in</Height>
+              <Visibility>
+                <Hidden>=not Fields!print_NTN.Value</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>6</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox47">
+                      <rd:DefaultName>textbox47</rd:DefaultName>
+                      <ZIndex>71</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="Customer Name: "&amp; Fields!Cust_name.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.25in</Height>
+              <Visibility>
+                <Hidden>=Len(Fields!Cust_name.Value)&lt; 1</Hidden>
+              </Visibility>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="textbox11">
+                      <rd:DefaultName>textbox11</rd:DefaultName>
+                      <ZIndex>70</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Product</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox28">
+                      <rd:DefaultName>textbox28</rd:DefaultName>
+                      <ZIndex>69</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value />
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox2">
+                      <rd:DefaultName>textbox2</rd:DefaultName>
+                      <ZIndex>68</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Price</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox1">
+                      <rd:DefaultName>textbox1</rd:DefaultName>
+                      <ZIndex>67</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Center</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Qty</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="textbox4">
+                      <rd:DefaultName>textbox4</rd:DefaultName>
+                      <ZIndex>66</ZIndex>
+                      <Style>
+                        <BorderStyle>
+                          <Bottom>Dotted</Bottom>
+                          <Top>Dotted</Top>
+                        </BorderStyle>
+                        <TextAlign>Right</TextAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <FontFamily>Verdana</FontFamily>
+                        <FontWeight>700</FontWeight>
+                        <FontSize>7pt</FontSize>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Total</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.2in</Height>
+              <Visibility>
+                <Hidden>=Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+            </TableRow>
+          </TableRows>
+        </Header>
+        <TableColumns>
+          <TableColumn>
+            <Width>0.03125in</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>0.625in</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>0.5in</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>0.5in</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>0.375in</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>0.625in</Width>
+          </TableColumn>
+        </TableColumns>
+      </Table>
+      <Textbox Name="textbox32">
+        <Left>0.125in</Left>
+        <Top>0.94792in</Top>
+        <rd:DefaultName>textbox32</rd:DefaultName>
+        <ZIndex>5</ZIndex>
+        <Width>0.375in</Width>
+        <Style>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>8pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>Pos:  </Value>
+      </Textbox>
+      <Textbox Name="MOP">
+        <Left>1.625in</Left>
+        <Top>0.94792in</Top>
+        <rd:DefaultName>MOP</rd:DefaultName>
+        <ZIndex>4</ZIndex>
+        <Width>1.25031in</Width>
+        <Style>
+          <TextAlign>Right</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>8pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>="Mop : " &amp; First(Fields!MOP.Value)</Value>
+      </Textbox>
+      <Textbox Name="Invoice_Caption">
+        <Left>0.125in</Left>
+        <rd:DefaultName>Invoice_Caption</rd:DefaultName>
+        <ZIndex>3</ZIndex>
+        <Visibility>
+          <Hidden>true</Hidden>
+        </Visibility>
+        <Width>2.75031in</Width>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>7pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>=First(Fields!Invoice_Caption.Value)</Value>
+      </Textbox>
+      <Textbox Name="Invoice_Company_Name">
+        <Left>0.125in</Left>
+        <Top>0.25in</Top>
+        <rd:DefaultName>Invoice_Company_Name</rd:DefaultName>
+        <ZIndex>2</ZIndex>
+        <Visibility>
+          <Hidden>=Fields!Print_Invoice_Header.Value="False"</Hidden>
+        </Visibility>
+        <Width>2.75031in</Width>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>8pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value />
+      </Textbox>
+      <Textbox Name="textbox16">
+        <Left>0.125in</Left>
+        <Top>0.5in</Top>
+        <ZIndex>1</ZIndex>
+        <Visibility>
+          <Hidden>=Fields!Print_Invoice_Header.Value="False"</Hidden>
+        </Visibility>
+        <Width>2.75031in</Width>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>8pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.375in</Height>
+        <Value>=First(Fields!Address.Value)</Value>
+      </Textbox>
+      <Textbox Name="textbox48">
+        <Left>0.125in</Left>
+        <Top>1.19792in</Top>
+        <Width>2.75031in</Width>
+        <Style>
+          <TextAlign>Left</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Verdana</FontFamily>
+          <FontSize>7pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.2in</Height>
+        <Value>="Invoice No: "&amp; First(Fields!sale_id.Value)</Value>
+      </Textbox>
+    </ReportItems>
+    <Height>5.85375in</Height>
+  </Body>
+  <PageHeader>
+    <Height>0.125in</Height>
+    <PrintOnLastPage>true</PrintOnLastPage>
+    <PrintOnFirstPage>true</PrintOnFirstPage>
+  </PageHeader>
+  <rd:ReportID>3d39a5a4-0349-4240-9a63-ac185a58782f</rd:ReportID>
+  <LeftMargin>0.1in</LeftMargin>
+  <EmbeddedImages>
+    <EmbeddedImage Name="chaseup_new">
+      <ImageData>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
+mY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vdGlmZi8xLjAvIiB4bWxuczpleGlmPSJodHRwOi8vbnMuYWRvYmUuY29tL2V4aWYvMS4wLyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M0IFdpbmRvd3MiIHhtcDpDcmVhdGVEYXRlPSIyMDEwLTA3LTA5VDE0OjE4OjEyKzA2OjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAxMC0wNy0wOVQxNDoxOTo1MSswNjowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAxMC0wNy0wOVQxNDoxOTo1MSswNjowMCIgZGM6Zm9ybWF0PSJpbWFnZS9qcGVnIiBwaG90b3Nob3A6Q29sb3JNb2RlPSIxIiBwaG90b3Nob3A6SUNDUHJvZmlsZT0iRG90IEdhaW4gMjAlIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjJGM0FGOEJFMzI4QkRGMTFBNkYwRkY2Q0NEQjMyREM4IiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjJGM0FGOEJFMzI4QkRGMTFBNkYwRkY2Q0NEQjMyREM4IiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6MkYzQUY4QkUzMjhCREYxMUE2RjBGRjZDQ0RCMzJEQzgiIHRpZmY6T3JpZW50YXRpb249IjEiIHRpZmY6WFJlc29sdXRpb249Ijk2MDAwMC8xMDAwMCIgdGlmZjpZUmVzb2x1dGlvbj0iOTYwMDAwLzEwMDAwIiB0aWZmOlJlc29sdXRpb25Vbml0PSIyIiB0aWZmOk5hdGl2ZURpZ2VzdD0iMjU2LDI1NywyNTgsMjU5LDI2MiwyNzQsMjc3LDI4NCw1MzAsNTMxLDI4MiwyODMsMjk2LDMwMSwzMTgsMzE5LDUyOSw1MzIsMzA2LDI3MCwyNzEsMjcyLDMwNSwzMTUs
+MzM0MzI7MkI3NzkyRkI4MjlGODMxNjczMkQ0QjkyNzlGN0M2M0YiIGV4aWY6UGl4ZWxYRGltZW5zaW9uPSIyMDAiIGV4aWY6UGl4ZWxZRGltZW5zaW9uPSI1MCIgZXhpZjpDb2xvclNwYWNlPSI2NTUzNSIgZXhpZjpOYXRpdmVEaWdlc3Q9IjM2ODY0LDQwOTYwLDQwOTYxLDM3MTIxLDM3MTIyLDQwOTYyLDQwOTYzLDM3NTEwLDQwOTY0LDM2ODY3LDM2ODY4LDMzNDM0LDMzNDM3LDM0ODUwLDM0ODUyLDM0ODU1LDM0ODU2LDM3Mzc3LDM3Mzc4LDM3Mzc5LDM3MzgwLDM3MzgxLDM3MzgyLDM3MzgzLDM3Mzg0LDM3Mzg1LDM3Mzg2LDM3Mzk2LDQxNDgzLDQxNDg0LDQxNDg2LDQxNDg3LDQxNDg4LDQxNDkyLDQxNDkzLDQxNDk1LDQxNzI4LDQxNzI5LDQxNzMwLDQxOTg1LDQxOTg2LDQxOTg3LDQxOTg4LDQxOTg5LDQxOTkwLDQxOTkxLDQxOTkyLDQxOTkzLDQxOTk0LDQxOTk1LDQxOTk2LDQyMDE2LDAsMiw0LDUsNiw3LDgsOSwxMCwxMSwxMiwxMywxNCwxNSwxNiwxNywxOCwyMCwyMiwyMywyNCwyNSwyNiwyNywyOCwzMDtCRTRBMUFGMUU0RjQ2QjE5MDRCNkU3ODQwNjM4M0VEMCI+IDx4bXBNTTpIaXN0b3J5PiA8cmRmOlNlcT4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNyZWF0ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6MkYzQUY4QkUzMjhCREYxMUE2RjBGRjZDQ0RCMzJEQzgiIHN0RXZ0OndoZW49IjIwMTAtMDctMDlUMTQ6MTk6NTErMDY6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCBDUzQ
+gV2luZG93cyIvPiA8L3JkZjpTZXE+IDwveG1wTU06SGlzdG9yeT4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC
+AgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgI
+CAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPD94cGFja2V0IGVuZD0idyI/Pv/iA6BJQ0NfUFJPRklMRQABAQAAA5BBREJFAhAAAHBydHJHUkFZWFlaIAfPAAYAAwAAAAAAAGFjc3BBUFBMAAAAAG5vbmUAAAAAAAAAAAAAAAAAAAABAAD21gABAAAAANMt
+QURCRQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABWNwcnQAAADAAAAAMmRlc2MAAAD0AAAAZ3d0cHQAAAFcAAAAFGJrcHQAAAFwAAAAFGtUUkMAAAGEAAACDHRleHQAAAAAQ29weXJpZ2h0IDE5OTkgQWRvYmUgU3lzdGVtcyBJbmNvcnBvcmF0ZWQAAABkZXNjAAAAAAAAAA1Eb3QgR2FpbiAyMCUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAAD21gABAAAAANMtWFlaIAAAAAAAAAAAAAAAAAAAAABjdXJ2AAAAAAAAAQAAAAAQACAAMABAAFAAYQB/AKAAxQDsARcBRAF1AagB3gIWAlICkALQAxMDWQOhA+wEOQSIBNoFLgWFBd4GOQaWBvYHVwe7CCIIigj0CWEJ0ApBCrQLKQugDBoMlQ0SDZIOEw6WDxwPoxAsELgRRRHUEmUS+BONFCQUvRVXFfQWkhcyF9QYeBkeGcYabxsbG8gcdh0nHdoejh9EH/wgtSFxIi4i7SOtJHAlNCX5JsEniihVKSIp8CrAK5IsZS06LhEu6i/EMKAxfTJcMz00HzUDNek20De5OKQ5kDp+O208Xj1RPkU/O0AzQSxCJkMiRCBFH0YgRyNIJ0ktSjRLPExHTVNOYE9vUH9RkVKlU7pU0VXpVwJYHlk6WlhbeFyZXbxe4GAGYS1iVmOAZKxl2WcIaDhpaWqda9FtB24/b3hwsnHucyt0anWqdux4L3l0erp8AX1KfpV/4YEugnyDzYUehnGHxYkbinKLy40ljoGP3ZE8kpuT/ZVflsOYKJmPmvecYJ3LnzegpaIUo4Wk9qZpp96pVKrLrEStvq85sLayNLO0tTS2t7g6ub+7Rbz
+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</ImageData>
+      <MIMEType>image/jpeg</MIMEType>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <DataSets>
+    <DataSet Name="CandelaKELDataSet_spSalesInvoiceNew">
+      <rd:DataSetInfo>
+        <rd:TableAdapterGetDataMethod>GetData</rd:TableAdapterGetDataMethod>
+        <rd:DataSetName>CandelaKELDataSet</rd:DataSetName>
+        <rd:TableAdapterFillMethod>Fill</rd:TableAdapterFillMethod>
+        <rd:TableAdapterName>spSalesInvoiceNewTableAdapter</rd:TableAdapterName>
+        <rd:TableName>spSalesInvoiceNew</rd:TableName>
+      </rd:DataSetInfo>
+      <Query>
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+        <CommandType>StoredProcedure</CommandType>
+        <CommandText>dbo.spSalesInvoiceNew</CommandText>
+        <DataSourceName>junxionConnectionString</DataSourceName>
+      </Query>
+      <Fields>
+        <Field Name="sale_id">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>sale_id</DataField>
+        </Field>
+        <Field Name="GT_amount">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>GT_amount</DataField>
+        </Field>
+        <Field Name="Mark_Discount">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>Mark_Discount</DataField>
+        </Field>
+        <Field Name="NT_amount">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>NT_amount</DataField>
+        </Field>
+        <Field Name="adjustment_amount">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>adjustment_amount</DataField>
+        </Field>
+        <Field Name="sale_date">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>sale_date</DataField>
+        </Field>
+        <Field Name="item_name">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>item_name</DataField>
+        </Field>
+        <Field Name="Product_code">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Product_code</DataField>
+        </Field>
+        <Field Name="Unit_price">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>Unit_price</DataField>
+        </Field>
+        <Field Name="qty">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>qty</DataField>
+        </Field>
+        <Field Name="product_discount_amount">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>product_discount_amount</DataField>
+        </Field>
+        <Field Name="mem_discount_amount">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>mem_discount_amount</DataField>
+        </Field>
+        <Field Name="pos_code">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>pos_code</DataField>
+        </Field>
+        <Field Name="Address">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Address</DataField>
+        </Field>
+        <Field Name="phone1">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>phone1</DataField>
+        </Field>
+        <Field Name="member_no">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>member_no</DataField>
+        </Field>
+        <Field Name="member_name">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>member_name</DataField>
+        </Field>
+        <Field Name="Invoice_Caption">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Invoice_Caption</DataField>
+        </Field>
+        <Field Name="Invoice_Company_Name">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Invoice_Company_Name</DataField>
+        </Field>
+        <Field Name="Invoice_Product_Name">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Invoice_Product_Name</DataField>
+        </Field>
+        <Field Name="Print_Inv_No">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Print_Inv_No</DataField>
+        </Field>
+        <Field Name="Footer_1">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Footer_1</DataField>
+        </Field>
+        <Field Name="Footer_2">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Footer_2</DataField>
+        </Field>
+        <Field Name="MOP">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>MOP</DataField>
+        </Field>
+        <Field Name="STN_no">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>STN_no</DataField>
+        </Field>
+        <Field Name="NTN_no">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>NTN_no</DataField>
+        </Field>
+        <Field Name="Print_STN">
+          <rd:TypeName>System.Boolean</rd:TypeName>
+          <DataField>Print_STN</DataField>
+        </Field>
+        <Field Name="print_NTN">
+          <rd:TypeName>System.Boolean</rd:TypeName>
+          <DataField>print_NTN</DataField>
+        </Field>
+        <Field Name="SalePerson">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>SalePerson</DataField>
+        </Field>
+        <Field Name="cust_cash">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>cust_cash</DataField>
+        </Field>
+        <Field Name="cust_bal">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>cust_bal</DataField>
+        </Field>
+        <Field Name="Comments">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Comments</DataField>
+        </Field>
+        <Field Name="Cust_name">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Cust_name</DataField>
+        </Field>
+        <Field Name="Technicaldetails">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Technicaldetails</DataField>
+        </Field>
+        <Field Name="Designer">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Designer</DataField>
+        </Field>
+        <Field Name="Print_Invoice_Header">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Print_Invoice_Header</DataField>
+        </Field>
+        <Field Name="Print_Product_Code">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Print_Product_Code</DataField>
+        </Field>
+        <Field Name="Round_Factor">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Round_Factor</DataField>
+        </Field>
+        <Field Name="Enable_Decimal">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Enable_Decimal</DataField>
+        </Field>
+        <Field Name="pro_vat">
+          <rd:TypeName>System.Decimal</rd:TypeName>
+          <DataField>pro_vat</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+  </DataSets>
+  <Width>3.03125in</Width>
+  <InteractiveHeight>6in</InteractiveHeight>
+  <Language>en-US</Language>
+  <PageFooter>
+    <Height>0.125in</Height>
+    <PrintOnLastPage>true</PrintOnLastPage>
+    <PrintOnFirstPage>true</PrintOnFirstPage>
+  </PageFooter>
+  <TopMargin>0.1in</TopMargin>
+  <PageHeight>6in</PageHeight>
+</Report>

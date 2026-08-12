@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="RichTextBox1.Text" xml:space="preserve"><value>There are some guidelines for passing parameters to the string.
+ 
+1:     first check the list of parameters of that screen. If this parameter is available into 
+the list then write this as it is mentioned in parameter list.
+2:     Parameters are case sensitive so write it carefully otherwise your mentioned text 
+will be sent in the message. 
+Below is the message parameters list.
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+   Screen Name                        Parameters:                            
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+1.	
+Sale &amp; Return:                        
+	                                ?Adjustment? 
+                                                ?Comments?
+                                                ?Amount?
+                                                ?ShopName?
+                                                ?InvoiceNo?
+                                                ?Time?
+                                                ?Qty?
+2.	
+Account Transactions:         
+		 	?ChargeToAccount?
+			?Amount?
+			?Time?
+ 			?ShopName?
+3.	
+Physical Audit              
+			?SystemQty?
+			?PhycalQty?
+			?QtyDifference?					
+			?Amount?
+			?ShopName?
+4.	
+Physical Audit Reversal
+			?SystemQty?
+			?PhysicalQty?
+			?QtyDifference?
+			?Amount?
+			?ShopName?
+5.	
+Customer Receipts
+			?Amount?
+			?PaymentType?
+			?CustomerName?
+			?ReceiptNo?
+			?ShopName?
+6.	
+Customer Payments
+			?Amount?
+			?PaymentType?
+			?CustomerName?
+			?ShopName?
+7.	
+Customer Claims
+			?CCFNumber?
+			?CustomerName?
+			?ShopName?
+8.	
+Daily cash Flow
+			?PhysicalCash?
+			?SubmittedCash?
+			?ClosingCash?
+			?ShopName?
+9.	
+Customer Special Orders
+			?Amount?
+			?Date?
+			?Advance?
+			?CustomerName?
+			?Remaining?
+			?ShopName?
+                                                ?TryDate?
+10.	
+Purchase Order
+			?Quantity?
+			?Amount?
+			?ShopName?
+			?PurchaseOrder?
+			?SupplierName?
+11.	
+GRN
+			?Quantity?
+			?Amount?
+			?ShopName?
+			?PurchaseOrder?
+			?SupplierName?
+			?BatchNo?
+12.	
+Purchase Return
+			?Quantity?
+			?Amount?
+			?ShopName?
+			?SupplierName?
+			?BatchNo?
+13.	
+Purchase Order Matrix
+			?Quantity?
+			?Amount?
+			?ShopName?
+			?PurchaseOrder?
+			?SupplierName?
+14.	
+GRN Matrix
+			?Quantity?
+			?Amount?
+			?ShopName?
+			?PurchaseOrder?
+			?SupplierName?
+			?BatchNo?
+15.	
+Purchase return Matrix
+			?Quantity?
+			?Amount?
+			?ShopName?
+			?SupplierName?
+			?BatchNo?
+16.	
+Supplier Payments
+			?Time?
+			?PaymentMode?
+			?ShopName?
+			?SupplierName?
+			?Amount?
+17.	
+GRN Posting
+			?ShopName?
+			?PostingID?
+			?PostingDate?
+			?User?
+
+
+</value></data>
+  <data name="txtConfiguration.Text" xml:space="preserve"><value>1:        Configuration:
+
+First of all you have to configure the basic SMS functionality for this purpose you
+have to (on) check “Send SMS to Customer, Supplier and HO” in System Configurations
+on “SMS / Webstore” tab.  
+
+2:      SMS (Settings) Configuration Screen:
+
+In “SMS Configuration” form,“SEND SMS” check means whether we want to send this
+SMS to respected recipient (Customer, Supplier or Head Office) or not .
+
+“Message Length” field shows the text message length . There is a “Evaluate Message
+Length” button which calculate the message length, it is for calculating the message 
+length on editing</value></data>
+  </root>

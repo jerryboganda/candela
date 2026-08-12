@@ -1,0 +1,57 @@
+{
+  "project": "Candela RMS (Retail Management Solution) v12.2.0.9",
+  "recoveredFrom": "Candela RMS Trial Ver-12029 64-Bit.msi",
+  "recoveryDate": "2026-08-13",
+  "root": "D:\\Projects\\Candela\\_Recovery",
+  "documentation": "_Recovery\\RECOVERY.md (read this first)",
+  "solution": "_Recovery\\src\\Candela.slnx",
+  "runnableApp": "_Recovery\\RunCandela\\Candela.exe",
+  "buildCommand": "cd _Recovery\\src; dotnet build Candela.slnx -c Release",
+  "buildRequires": [".NET SDK 10", "Microsoft.NETFramework.ReferenceAssemblies (nuget)", "System.Resources.Extensions (nuget)"],
+  "targetFramework": "net462 (original was net451)",
+  "mainExePlatformTarget": "x86",
+  "licensing": {
+    "algorithm": "AES/Rijndael CBC PKCS7 128-bit, hex output, Windows-1252",
+    "key": "f (0x66 zero-padded to 16)",
+    "iv": "%1Az=-@qT (zero-padded to 16)",
+    "cryptoClass": "Utility.Utility.SymmetricEncryption (Encrypt/Decrypt with key \"f\")",
+    "fingerprintPlaintext": "MAC1,MAC2,MotherboardSerial, MotherboardSerial (MACs '-'-delimited, first 2 non-loopback NICs; MB serial fallback BIOS serial, fallback C: volume serial)",
+    "registrationKeyFormat": "4 CRLF lines: Encrypt(MAC1), Encrypt(MAC2), Encrypt(MB), Encrypt(MB)",
+    "validation": "pass if ANY decrypted CANDELA_ID/1/2 == MAC1/MAC2/MB; else CANDELA_ID3='Trial'",
+    "expiryConfigKey": "CandelaLED = Encrypt(\"yyyy-MM-dd\",\"f\")",
+    "fullBuildConfigKey": "Version = Encrypt(\"1\",\"f\")",
+    "thisMachine": {
+      "computerName": "DESKTOP-ISMR85K",
+      "mac1": "8C-DC-D4-34-28-6F",
+      "mac2": "",
+      "motherboardSerial": "1CD7CA92",
+      "registrationKey": [
+        "EA1FF2CE001B79FA48D1A37F1F2059B0994E886CD0A947DA2E22D2AC00C32B1B",
+        "AC60E35818C512D09235B17397D89A4CE21732F169619A21DFEF34EECCCE086B",
+        "B5F4B33A35382AB84218B3FD54FFE67C",
+        "B5F4B33A35382AB84218B3FD54FFE67C"
+      ],
+      "candelaLED_expiry9999": "553E061F5F3219B442BB0E5CDFCEEA62",
+      "version_full": "2939F1166AD1C7B2C0A1A1870E5DA5B8"
+    }
+  },
+  "database": {
+    "server": "(local) (SQL Server 2022)",
+    "auth": "sa / lumensoft2003 (Candela installer default; sa was enabled)",
+    "database": "Candela (restored from CandelaBlank.bak)",
+    "defaultLogin": "demo / demo",
+    "pcRegistrationTable": "tblComputerList (must contain computer_name = machine name)",
+    "licenseTable": "tblRCMSConfiguration"
+  },
+  "keyGenerators": {
+    "cli": "_Recovery\\src\\CandelaLicenseGen (net10.0) -> commands: fingerprint | gen <fp> [--out f] | verify <keyfile> | encrypt <text> | decrypt <hex> | writeconfig <cfg> <server> <db> <user> <pass>",
+    "gui": "_Recovery\\src\\CandelaLicenseGen.Gui (net462 WinForms) -> exe at _Recovery\\dist\\LicenseGenerator-GUI\\CandelaLicenseGen.exe"
+  },
+  "criticalGotchas": [
+    "dotnet build overwrites Candela.exe.config with binding-redirects-only -> must write real config (use writeconfig command)",
+    "RunCandela needs System.Resources.Extensions.dll + all bin output DLLs copied in",
+    "trial screen has no key entry; apply license via SQL to tblRCMSConfiguration then restart",
+    "login fails 'This computer is not found in the list' until tblComputerList has the machine",
+    "VB closure lambdas and renamed same-name members were fixed by hand/IL - do not refactor them"
+  ]
+}

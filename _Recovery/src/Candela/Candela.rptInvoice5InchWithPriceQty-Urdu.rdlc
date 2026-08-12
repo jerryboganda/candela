@@ -1,0 +1,3469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <Body>
+    <ReportItems>
+      <Textbox Name="MOP">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="Mop : " &amp; iif(First(Fields!MOP.Value)= "Cash Sales" ,"نقد فروخت" , iif(First(Fields!MOP.Value) = "Credit Sales", "ادھار فروخت" , "کریڈٹ کارڈ"))</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                  <Language>ur-PK</Language>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Right</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>MOP</rd:DefaultName>
+        <Top>0.78472in</Top>
+        <Left>2.46181in</Left>
+        <Height>0.19792in</Height>
+        <Width>2.37152in</Width>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="sale_date">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="Date: " &amp; Format(First(Fields!sale_date.Value), "dd-MMM-yyyy hh:mm:ss tt")</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                  <Format>dd-MMM-yyyy</Format>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Left</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>sale_date</rd:DefaultName>
+        <Top>1.20486in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.17708in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>1</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Invoice_Caption">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=First(Fields!Invoice_Caption.Value)</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>14pt</FontSize>
+                  <Language>ur-PK</Language>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Center</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Invoice_Caption</rd:DefaultName>
+        <Height>0.15625in</Height>
+        <Width>4.83333in</Width>
+        <ZIndex>2</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Tablix Name="table2">
+        <TablixBody>
+          <TablixColumns>
+            <TablixColumn>
+              <Width>1.11459in</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>1.16667in</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>1.42706in</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>1.11459in</Width>
+            </TablixColumn>
+          </TablixColumns>
+          <TablixRows>
+            <TablixRow>
+              <Height>0.42363in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox96">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value EvaluationMode="Constant">کل رقم</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Bold</FontWeight>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>88</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>Solid</Style>
+                        </Border>
+                        <TopBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </BottomBorder>
+                        <LeftBorder>
+                          <Style>None</Style>
+                        </LeftBorder>
+                        <RightBorder>
+                          <Style>None</Style>
+                        </RightBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox103">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>قیمت</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Bold</FontWeight>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>86</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <TopBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox104">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>   پراڈکٹ کوڈ</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Bold</FontWeight>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>85</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <TopBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox3">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>تعداد</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Bold</FontWeight>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                            <TextRun>
+                              <Value xml:space="preserve">         </Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Bold</FontWeight>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox3</rd:DefaultName>
+                      <ZIndex>84</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <TopBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Color>Black</Color>
+                          <Style>Dotted</Style>
+                          <Width>1pt</Width>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>8pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.42709in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox21">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>= round(((Fields!Unit_price.Value*Fields!qty.Value)-(Fields!product_discount_amount.Value)), IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>6</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox95">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Fields!Unit_price.Value,IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>4</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox99">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Fields!Product_code.Value</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>3</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox4">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Round(Fields!qty.Value,CInt(Fields!Round_Factor.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox4</rd:DefaultName>
+                      <ZIndex>2</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>12pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                        <Direction>RTL</Direction>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.35683in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox20">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Fields!item_name.Value</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox20</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>3</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox28">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox28</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.46528in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox19">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Sum((Fields!Unit_price.Value*Fields!qty.Value)),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>13</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <TopBorder>
+                          <Style>Dotted</Style>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Style>Dotted</Style>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox1">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox1</rd:DefaultName>
+                      <ZIndex>11</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <TopBorder>
+                          <Style>Dotted</Style>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Style>Dotted</Style>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox2">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>کل تعداد</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox2</rd:DefaultName>
+                      <ZIndex>10</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <TopBorder>
+                          <Style>Dotted</Style>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Style>Dotted</Style>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox5">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Sum(Fields!qty.Value),CInt(Fields!Round_Factor.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox5</rd:DefaultName>
+                      <ZIndex>9</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <TopBorder>
+                          <Style>Dotted</Style>
+                        </TopBorder>
+                        <BottomBorder>
+                          <Style>Dotted</Style>
+                        </BottomBorder>
+                        <PaddingLeft>12pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.05in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox22">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Verdana</FontFamily>
+                                <FontSize>7pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>20</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox24">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Verdana</FontFamily>
+                                <FontSize>7pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>18</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox25">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Verdana</FontFamily>
+                                <FontSize>7pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>17</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox6">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Verdana</FontFamily>
+                                <FontSize>7pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Left</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox6</rd:DefaultName>
+                      <ZIndex>16</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.4132in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox18">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Sum((Fields!Unit_price.Value*Fields!qty.Value)),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>25</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox85">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>گراس ٹوٹل </Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox85</rd:DefaultName>
+                      <ZIndex>23</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox7">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox7</rd:DefaultName>
+                      <ZIndex>22</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.41238in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox17">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Sum(Fields!product_discount_amount.Value),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>30</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox107">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>رعایت </Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox107</rd:DefaultName>
+                      <ZIndex>28</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox8">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox8</rd:DefaultName>
+                      <ZIndex>27</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.35151in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox55">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(first(Fields!mem_discount_amount.Value),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>35</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox110">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>کسٹمر رعایت</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox110</rd:DefaultName>
+                      <ZIndex>33</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox9">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox9</rd:DefaultName>
+                      <ZIndex>32</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.28901in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox56">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(first(Fields!adjustment_amount.Value),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>40</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox112">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>فیصد/نقدرعایت</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox112</rd:DefaultName>
+                      <ZIndex>38</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox10">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox10</rd:DefaultName>
+                      <ZIndex>37</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.32209in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox57">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(first(Fields!Mark_Discount.Value),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>45</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox114">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>مارکیٹ رعایت </Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox114</rd:DefaultName>
+                      <ZIndex>43</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox11">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox11</rd:DefaultName>
+                      <ZIndex>42</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.3464in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox64">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Sum(Fields!pro_vat.Value*(Fields!qty.Value/iif(val(Fields!pro_weight.Value) =0 ,1,Fields!pro_weight.Value))),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox64</rd:DefaultName>
+                      <Visibility>
+                        <Hidden>=sum(fields!pro_vat.Value) = 0</Hidden>
+                      </Visibility>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox65">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>ٹیکس</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox65</rd:DefaultName>
+                      <Visibility>
+                        <Hidden>=sum(fields!pro_vat.Value) = 0</Hidden>
+                      </Visibility>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox69">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox69</rd:DefaultName>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.36539in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox60">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(sum((Fields!Unit_price.Value*Fields!qty.Value)-(Fields!product_discount_amount.Value))+ first(fields!adjustment_amount.Value)-first(fields!Mark_Discount.value)- first(fields!mem_discount_amount.Value)+ Sum(Fields!pro_vat.Value*(Fields!qty.Value/iif(val(Fields!pro_weight.Value) =0 ,1,Fields!pro_weight.Value))),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>50</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox116">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>مجموعی بل</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox116</rd:DefaultName>
+                      <ZIndex>48</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>5pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox12">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox12</rd:DefaultName>
+                      <ZIndex>47</ZIndex>
+                      <Style>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.33334in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox67">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(first(Fields!cust_cash.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>55</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox118">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>وصولی رقم</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox118</rd:DefaultName>
+                      <ZIndex>53</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox14">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox14</rd:DefaultName>
+                      <ZIndex>52</ZIndex>
+                      <Style>
+                        <BottomBorder>
+                          <Style>None</Style>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.35417in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox68">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(first(Fields!cust_bal.Value),IIf(Fields!Enable_Decimal.Value="False",0,2))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <ZIndex>60</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox120">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>واپسی رقم</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox120</rd:DefaultName>
+                      <ZIndex>58</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="textbox15">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Tahoma</FontFamily>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>textbox15</rd:DefaultName>
+                      <ZIndex>57</ZIndex>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.34375in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox141">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Fields!CustomerPrevBalance.Value,CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox141</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox166">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>پچھلا </Value>
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#222222</Color>
+                              </Style>
+                            </TextRun>
+                            <TextRun>
+                              <Value>بیلنس</Value>
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox166</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox16">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#222222</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox16</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.35417in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox145">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(sum((Fields!Unit_price.Value*Fields!qty.Value)-(Fields!product_discount_amount.Value))+ first(fields!adjustment_amount.Value)-first(fields!Mark_Discount.value)- first(fields!mem_discount_amount.Value)+ Sum(Fields!pro_vat.Value*(Fields!qty.Value/iif(val(Fields!pro_weight.Value) =0 ,1,Fields!pro_weight.Value))),CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox145</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox171">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>موجودہ انوائس</Value>
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox171</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox26">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox26</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.35417in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox149">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(round(sum((Fields!Unit_price.Value*Fields!qty.Value)-(Fields!product_discount_amount.Value))+ first(fields!adjustment_amount.Value)-first(fields!Mark_Discount.value)- first(fields!mem_discount_amount.Value)+ Sum(Fields!pro_vat.Value*(Fields!qty.Value/iif(val(Fields!pro_weight.Value) =0 ,1,Fields!pro_weight.Value))),CInt(Fields!Amount_rounding.Value))+Fields!CustomerPrevBalance.Value,CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox149</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox172">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>کل وصولی</Value>
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox172</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                    <rd:Selected>true</rd:Selected>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox29">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox29</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.34375in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox153">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round(Fields!CustomerReceipt.Value,CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox153</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox173">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>کسٹمر رسید</Value>
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox173</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox31">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox31</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.33333in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox157">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=round((round(sum((Fields!Unit_price.Value*Fields!qty.Value)-(Fields!product_discount_amount.Value))+ first(fields!adjustment_amount.Value)-first(fields!Mark_Discount.value)- first(fields!mem_discount_amount.Value)+ Sum(Fields!pro_vat.Value*(Fields!qty.Value/iif(val(Fields!pro_weight.Value) =0 ,1,Fields!pro_weight.Value))),CInt(Fields!Amount_rounding.Value))+Fields!CustomerPrevBalance.Value)-Fields!CustomerReceipt.Value,CInt(Fields!Amount_rounding.Value))</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Bold</FontWeight>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox157</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox174">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>نیٹ</Value>
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                            <TextRun>
+                              <Value>بیلنس</Value>
+                              <Style>
+                                <FontStyle>Normal</FontStyle>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                                <FontWeight>Normal</FontWeight>
+                                <TextDecoration>None</TextDecoration>
+                                <Color>#000000</Color>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox174</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>2</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox33">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                                <FontSize>12pt</FontSize>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox33</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>10pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.05208in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox237">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style>
+                                <FontFamily>Verdana</FontFamily>
+                                <FontSize>8pt</FontSize>
+                                <Language>ur-PK</Language>
+                              </Style>
+                            </TextRun>
+                          </TextRuns>
+                          <Style>
+                            <TextAlign>Right</TextAlign>
+                          </Style>
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox237</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Style>None</Style>
+                        </Border>
+                        <BottomBorder>
+                          <Style>Dotted</Style>
+                        </BottomBorder>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                    <ColSpan>4</ColSpan>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell />
+                <TablixCell />
+                <TablixCell />
+              </TablixCells>
+            </TablixRow>
+          </TablixRows>
+        </TablixBody>
+        <TablixColumnHierarchy>
+          <TablixMembers>
+            <TablixMember />
+            <TablixMember />
+            <TablixMember />
+            <TablixMember />
+          </TablixMembers>
+        </TablixColumnHierarchy>
+        <TablixRowHierarchy>
+          <TablixMembers>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+              <KeepWithGroup>After</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Group Name="table2_Details_Group">
+                <DataElementName>Detail</DataElementName>
+              </Group>
+              <TablixMembers>
+                <TablixMember>
+                  <Visibility>
+                    <Hidden>=Parameters!HideDetail.Value</Hidden>
+                  </Visibility>
+                </TablixMember>
+                <TablixMember>
+                  <Visibility>
+                    <Hidden>=Fields!Invoice_Product_Name.Value="False" or Fields!Print_Product_Code.Value="False" or Parameters!HideDetail.Value</Hidden>
+                  </Visibility>
+                </TablixMember>
+              </TablixMembers>
+              <DataElementName>Detail_Collection</DataElementName>
+              <DataElementOutput>Output</DataElementOutput>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=Not Parameters!HideDetail.Value</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>= Sum((Fields!product_discount_amount.Value)) = 0</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>= Fields!mem_discount_amount.Value = 0</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=Fields!adjustment_amount.Value=0</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=Fields!Mark_Discount.Value=0</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <KeepWithGroup>Before</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=Sum(Fields!cust_cash.Value)=0</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=Sum(Fields!cust_cash.Value)=0</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+              <KeepTogether>true</KeepTogether>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=CStr(Fields!MOP.Value)&lt;&gt;"Credit Sales"</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=CStr(Fields!MOP.Value)&lt;&gt;"Credit Sales"</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=CStr(Fields!MOP.Value)&lt;&gt;"Credit Sales"</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=CStr(Fields!MOP.Value)&lt;&gt;"Credit Sales"</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <Visibility>
+                <Hidden>=CStr(Fields!MOP.Value)&lt;&gt;"Credit Sales"</Hidden>
+              </Visibility>
+              <KeepWithGroup>Before</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <KeepWithGroup>Before</KeepWithGroup>
+            </TablixMember>
+          </TablixMembers>
+        </TablixRowHierarchy>
+        <DataSetName>newCandelaDataset_spSalesInvoiceNew</DataSetName>
+        <Top>2.05209in</Top>
+        <Left>0.01042in</Left>
+        <Height>6.69157in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>3</ZIndex>
+        <Style>
+          <FontFamily>Tahoma</FontFamily>
+          <FontSize>8pt</FontSize>
+          <Language>ur-PK</Language>
+        </Style>
+      </Tablix>
+      <Textbox Name="sale_id">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=iif(First(Fields!Print_Inv_No.Value, "newCandelaDataset_spSalesInvoiceNew"), "Receipt #: " &amp; First(Fields!sale_id.Value, "newCandelaDataset_spSalesInvoiceNew"), "")</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                  <Language>ur-PK</Language>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>sale_id</rd:DefaultName>
+        <Top>1.01042in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.16666in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>4</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox70">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=Fields!Invoice_Company_Name.Value</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                  <FontWeight>Bold</FontWeight>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Center</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox70</rd:DefaultName>
+        <Top>0.15625in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.16668in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>5</ZIndex>
+        <Visibility>
+          <Hidden>=Fields!Print_Invoice_Header.Value="False"</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox71">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Duplicate</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                  <FontWeight>Bold</FontWeight>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Center</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox71</rd:DefaultName>
+        <Top>0.51737in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.23958in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>6</ZIndex>
+        <Visibility>
+          <Hidden>=Fields!Mode.Value=0 or Fields!Duplicate_Invoice.Value=False</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox75">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=Fields!Address.Value</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Center</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox75</rd:DefaultName>
+        <Top>0.32292in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.16667in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>7</ZIndex>
+        <Visibility>
+          <Hidden>=Fields!Print_Invoice_Header.Value="False"</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox76">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="Pos: " &amp; First(Fields!pos_code.Value)</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox76</rd:DefaultName>
+        <Top>0.77084in</Top>
+        <Left>0.02084in</Left>
+        <Height>0.19792in</Height>
+        <Width>2.37152in</Width>
+        <ZIndex>8</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="textbox53">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="STN: " &amp; Fields!STN_no.Value</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>textbox53</rd:DefaultName>
+        <Top>1.40972in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.15314in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>9</ZIndex>
+        <Visibility>
+          <Hidden>= not Fields!Print_STN.Value</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="textbox54">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="NTN: " &amp; Fields!NTN_no.Value</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>textbox54</rd:DefaultName>
+        <Top>1.59064in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.16736in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>10</ZIndex>
+        <Visibility>
+          <Hidden>=not Fields!print_NTN.Value</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="textbox47">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="Customer Name: " &amp; Fields!Cust_name.Value</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>textbox47</rd:DefaultName>
+        <Top>1.78578in</Top>
+        <Left>0.01042in</Left>
+        <Height>0.17083in</Height>
+        <Width>4.82291in</Width>
+        <ZIndex>11</ZIndex>
+        <Visibility>
+          <Hidden>=Len(Fields!Cust_name.Value)&lt; 1</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox229">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="Sales Person: "&amp; First(Fields!SalePerson.Value)</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                  <Format>#,0.00</Format>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox229</rd:DefaultName>
+        <Top>9.07352in</Top>
+        <Left>0.02084in</Left>
+        <Height>0.30209in</Height>
+        <Width>4.81249in</Width>
+        <ZIndex>12</ZIndex>
+        <Visibility>
+          <Hidden>=Len(First(Fields!SalePerson.Value))&lt; 1</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox230">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>="Comments: " &amp; Fields!Comments.Value</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                  <Format>#,0.00</Format>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox230</rd:DefaultName>
+        <Top>9.4285in</Top>
+        <Left>0.02084in</Left>
+        <Height>0.37072in</Height>
+        <Width>4.81249in</Width>
+        <ZIndex>13</ZIndex>
+        <Visibility>
+          <Hidden>=Len(First(Fields!Comments.Value))&lt; 1</Hidden>
+        </Visibility>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox231">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=First(Fields!Footer_1.Value)</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox231</rd:DefaultName>
+        <Top>9.75488in</Top>
+        <Left>0.02084in</Left>
+        <Height>0.29433in</Height>
+        <Width>4.81249in</Width>
+        <ZIndex>14</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox232">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=First(Fields!Footer_2.Value)</Value>
+                <Style>
+                  <FontFamily>Jameel Noori Nastaleeq</FontFamily>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox232</rd:DefaultName>
+        <Top>10.11866in</Top>
+        <Left>0.02084in</Left>
+        <Height>0.37848in</Height>
+        <Width>4.81249in</Width>
+        <ZIndex>15</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+    </ReportItems>
+    <Height>10.49714in</Height>
+    <Style />
+  </Body>
+  <Width>5.16667in</Width>
+  <Page>
+    <PageFooter>
+      <Height>0.34375in</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <Style />
+    </PageFooter>
+    <PageHeight>8.5in</PageHeight>
+    <PageWidth>3.1in</PageWidth>
+    <InteractiveHeight>6in</InteractiveHeight>
+    <InteractiveWidth>5in</InteractiveWidth>
+    <Style />
+  </Page>
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="CandelaKELConnectionString">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString>Data Source=TELENOR;Initial Catalog=CandelaKEL;User ID=sa;Password=lumensoft2003</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>53114078-23a8-420f-a9b5-c86a99c3d375</rd:DataSourceID>
+    </DataSource>
+    <DataSource Name="junxionConnectionString">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:DataSourceID>80b4951e-b414-4ed3-8062-9d29414f9a1f</rd:DataSourceID>
+    </DataSource>
+    <DataSource Name="newCandelaDataset">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>db9a22e6-bf16-4677-a234-30fc77c01f41</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="newCandelaDataset_spSalesInvoiceNew">
+      <Query>
+        <DataSourceName>newCandelaDataset</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="Mode">
+          <DataField>Mode</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="sale_id">
+          <DataField>sale_id</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="shop_id">
+          <DataField>shop_id</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="vat_type">
+          <DataField>vat_type</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Taged_Price">
+          <DataField>Taged_Price</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="pro_weight">
+          <DataField>pro_weight</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Unit_Measure">
+          <DataField>Unit_Measure</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="GT_amount">
+          <DataField>GT_amount</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Mark_Discount">
+          <DataField>Mark_Discount</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="NT_amount">
+          <DataField>NT_amount</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="adjustment_amount">
+          <DataField>adjustment_amount</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="sale_date">
+          <DataField>sale_date</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="item_name">
+          <DataField>item_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Product_code">
+          <DataField>Product_code</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Duplicate_Invoice">
+          <DataField>Duplicate Invoice</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Unit_price">
+          <DataField>Unit_price</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="qty">
+          <DataField>qty</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="product_discount_amount">
+          <DataField>product_discount_amount</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="mem_discount_amount">
+          <DataField>mem_discount_amount</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="pos_code">
+          <DataField>pos_code</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Address">
+          <DataField>Address</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="phone1">
+          <DataField>phone1</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="member_no">
+          <DataField>member_no</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="member_name">
+          <DataField>member_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Cust_Address">
+          <DataField>Cust_Address</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Phone_off">
+          <DataField>Phone_off</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Invoice_Caption">
+          <DataField>Invoice_Caption</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Invoice_Company_Name">
+          <DataField>Invoice_Company_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Invoice_Product_Name">
+          <DataField>Invoice_Product_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Print_Inv_No">
+          <DataField>Print_Inv_No</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Footer_1">
+          <DataField>Footer_1</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Footer_2">
+          <DataField>Footer_2</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="MOP">
+          <DataField>MOP</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="STN_no">
+          <DataField>STN_no</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="NTN_no">
+          <DataField>NTN_no</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Print_STN">
+          <DataField>Print_STN</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="print_NTN">
+          <DataField>print_NTN</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="SalePerson">
+          <DataField>SalePerson</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="cust_cash">
+          <DataField>cust_cash</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="cust_bal">
+          <DataField>cust_bal</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Comments">
+          <DataField>Comments</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Cust_name">
+          <DataField>Cust_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Technicaldetails">
+          <DataField>Technicaldetails</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Designer">
+          <DataField>Designer</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Print_Invoice_Header">
+          <DataField>Print_Invoice_Header</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Print_Product_Code">
+          <DataField>Print_Product_Code</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Round_Factor">
+          <DataField>Round_Factor</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Enable_Decimal">
+          <DataField>Enable_Decimal</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="ShowInvoiceLogo">
+          <DataField>ShowInvoiceLogo</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="pro_vat">
+          <DataField>pro_vat</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Amount_rounding">
+          <DataField>Amount_rounding</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Batch_No">
+          <DataField>Batch_No</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="additional_tax">
+          <DataField>additional_tax</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="additional_tax_percent">
+          <DataField>additional_tax_percent</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TotalForVatOnly">
+          <DataField>TotalForVatOnly</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="EmployeeRegNo">
+          <DataField>EmployeeRegNo</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="EmployeeName">
+          <DataField>EmployeeName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="DepartmentName">
+          <DataField>DepartmentName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CustomerReceipt">
+          <DataField>CustomerReceipt</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CustomerPrevBalance">
+          <DataField>CustomerPrevBalance</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="tablename">
+          <DataField>tablename</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="GroupName">
+          <DataField>GroupName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="phone_mobile">
+          <DataField>phone_mobile</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="SizeCode">
+          <DataField>SizeCode</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Sub_Category">
+          <DataField>Sub_Category</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="vatfactor">
+          <DataField>vatfactor</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="shop_code">
+          <DataField>shop_code</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="colorName">
+          <DataField>colorName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="sizeName">
+          <DataField>sizeName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TaxCode">
+          <DataField>TaxCode</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>newCandelaDataset</rd:DataSetName>
+        <rd:SchemaPath>D:\SVN\Candela New\Candela New\Candela\Reports\newCandelaDataset.xsd</rd:SchemaPath>
+        <rd:TableName>spSalesInvoiceNew</rd:TableName>
+        <rd:TableAdapterFillMethod />
+        <rd:TableAdapterGetDataMethod />
+        <rd:TableAdapterName />
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+  <ReportParameters>
+    <ReportParameter Name="HideDetail">
+      <DataType>Boolean</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>HideDetail</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <EmbeddedImages>
+    <EmbeddedImage Name="nooria_rizvia_logo">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>/9j/4AAQSkZJRgABAQEAYABgAAD/4RD0RXhpZgAATU0AKgAAAAgABAE7AAIAAAAOAAAISodpAAQAAAABAAAIWJydAAEAAAAcAAAQ0OocAAcAAAgMAAAAPgAAAAAc6gAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFNhamphZCBLaGFsaWQAAAWQAwACAAAAFAAAEKaQBAACAAAAFAAAELqSkQACAAAAAzQ4AACSkgACAAAAAzQ4AADqHAAHAAAIDAAACJoAAAAAHOoAAAAIAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAyMDEwOjEyOjE1IDE1OjMyOjEyADIwMTA6MTI6MTUgMTU6MzI6MTIAAABTAGEAagBqAGEAZAAgAEsAaABhAGwAaQBkAAAA/+IDoElDQ19QUk9GSUxFAAEBAAADkAAAAAACEAAAcHJ0ckdSQVlYWVogB9kABgACAAwAOAAGYWNzcE1TRlQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPbWAAEAAAAA0y0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAFY3BydAAAAMAAAAAyZGVzYwAAAPQAAABnd3RwdAAAAVwAAAAUYmtwdAAAAXAAAAAUa1RSQwAAAYQAAAIMdGV4dAAAAABDb3B5cmlnaHQgKGMpIDIwMDkgQ29yZWwgQ29ycG9yYXRpb24AAAAAAAAAAGRlc2MAAAAAAAAADURvdCBHYWluIDIwJQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWFlaIAAAAAAAAPbWAAEAAAAA0y1YWVogAAAAAAAAAAAAAAAAAAAAAGN1cnYAAAAAAAABAAAAABAAIAAwAEAAUABhAH8AoADFAOwBFwFEAXUBqAHeAhYCUgKQAtADEwNZA6ED7AQ5BIgE2gUuBYUF3gY5BpYG9gdXB7sIIgiKCPQJYQnQCkEKtAspC6AMGgyVDRINkg4TDpYPHA+jECwQuBFFEdQSZRL4E40UJBS9FVcV9BaSFzIX1Bh4GR4ZxhpvGxsbyBx2HScd2h6OH0Qf/CC1IXEiLiLtI60kcCU0JfkmwSeKKFUpIinwKsArkixlLTouES7qL8QwoDF9MlwzPTQfNQM16TbQN7k4pDmQOn47bTxePVE+RT87QDNBLEImQyJEIEUfRiBHI0gnSS1KNEs8TEdNU05gT29Qf1GRUqVTulTRVelXAlgeWTpaWFt4XJldvF7gYAZhLWJWY4BkrGXZZwhoOGlpap1r0W0Hbj9veHCyce5zK3Rqdap27HgveXR6unwBfUp+lX/hgS6CfIPNhR6GcYfFiRuKcovLjSWOgY/dkTySm5P9lV+Ww5gomY+a95xgncufN6ClohSjhaT2pmmn3qlUqsusRK2+rzmwtrI0s7S1NLa3uDq5v7tFvM2+Vr/gwWzC+cSHxhfHqMk7ys7MY836z5LRK9LF1GHV/tec2Tza3dx/
+3iPfyOFu4xbkv+Zp6BTpwetv7R/u0PCC8jXz6vWg91f5EPrK/IX+Qf///+ELIGh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8APD94cGFja2V0IGJlZ2luPSfvu78nIGlkPSdXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQnPz4NCjx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iPjxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+PHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9InV1aWQ6ZmFmNWJkZDUtYmEzZC0xMWRhLWFkMzEtZDMzZDc1MTgyZjFiIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iLz48cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0idXVpZDpmYWY1YmRkNS1iYTNkLTExZGEtYWQzMS1kMzNkNzUxODJmMWIiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyI+PHhtcDpDcmVhdGVEYXRlPjIwMTAtMTItMTVUMTU6MzI6MTIuNDc1PC94bXA6Q3JlYXRlRGF0ZT48L3JkZjpEZXNjcmlwdGlvbj48cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0idXVpZDpmYWY1YmRkNS1iYTNkLTExZGEtYWQzMS1kMzNkNzUxODJmMWIiIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyI+PGRjOmNyZWF0b3I+PHJkZjpTZXEgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj48cmRmOmxpPlNhamphZCBLaGFsaWQ8L3Jk
+ZjpsaT48L3JkZjpTZXE+DQoJCQk8L2RjOmNyZWF0b3I+PC9yZGY6RGVzY3JpcHRpb24+PC9yZGY6UkRGPjwveDp4bXBtZXRhPg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAg
+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8P3hwYWNrZXQgZW5kPSd3Jz8+/9sAQwABAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEB/8AACwgAUwGwAQERAP/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgME
+BQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/aAAgBAQAAPwD+/iiiiuW8Z+OPBXw58O6h4v8AiF4w8LeA/CWkRGbVfFHjPxBpPhfw7pkIBYzahret3djpllEFViZLm5iQBSc4BrwX4Kfth/BT9o3xVqGgfA278a/Ejw5pWkXOq3nxg0b4deNbL4E3MkF5ZWkOj+F/jDr+i6P4H+ImsXovRdwW/wANtW8YW9vY21zdald2Eaxed9R0UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUVFNNDbRSXFxKkMEKNJNNKwSKKNRl5JXYhY40UFpJHISNAzuyqpI5i88UQWnjnw54LbZ9p1/wAJ+NPFEOT+88jwhrHgLSrnaM8p5nje13nHB8vkZ5g0LXhe+LfHXh9n3PoM3hy7VScmODW9GVkQDspm065kAx953OTnAk0HxZaazqnxA0/zIYh4D8U2vhy/lZ1RInuPAngzxsXndiFj2Wfi2BmZiqrEFY4HNdajrIiuhyrqrqcEZVgCpwQCMgg4IBHcU6iiiiiivye/a2+A37In7JXw+/aN/wCChPjj9mjXf2rPix4EsvEXxYjt/Gs2t/GrxNp+pXeo28On6b8NdF8dXHibwv8AB3wZ4Vju7NdT1fwF4X0oeDvAGj6pr9/DrL6Zd/bfQ/8Aglh+3lqP/BRT9kzwr+0HrPwW8XfBPWLjUL/wzqul6zYXg8FeKdQ0Ipa33iv4R+Ir2K3l8UeArq9W405bqS3S40PxDpuueFrqfUptEOr6
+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</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <Language>en-US</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>3d39a5a4-0349-4240-9a63-ac185a58782f</rd:ReportID>
+</Report>

@@ -1,0 +1,34 @@
+// alternative Program body to dump methods + IL for a type
+using System.Reflection.Metadata;
+using System.Reflection.PortableExecutable;
+
+string path = args[0];
+string typeFilter = args[1];
+
+using var fs = File.OpenRead(path);
+using var pe = new PEReader(fs);
+MetadataReader md = pe.GetMetadataReader();
+
+foreach (TypeDefinitionHandle th in md.TypeDefinitions)
+{
+    TypeDefinition t = md.GetTypeDefinition(th);
+    string tname = md.GetString(t.Namespace) + "." + md.GetString(t.Name);
+    if (!tname.Contains(typeFilter, StringComparison.OrdinalIgnoreCase)) continue;
+    Console.WriteLine("TYPE " + tname);
+    foreach (FieldDefinitionHandle fh in t.GetFields())
+    {
+        FieldDefinition f = md.GetFieldDefinition(fh);
+        Console.WriteLine("  FIELD " + md.GetString(f.Name));
+    }
+    foreach (MethodDefinitionHandle mh in t.GetMethods())
+    {
+        MethodDefinition m = md.GetMethodDefinition(mh);
+        Console.WriteLine("  METHOD " + md.GetString(m.Name) + "  rva=0x" + m.RelativeVirtualAddress.ToString("x"));
+        if (m.RelativeVirtualAddress != 0)
+        {
+            var body = pe.GetMethodBody(m.RelativeVirtualAddress);
+            var il = body.GetILBytes();
+            Console.WriteLine("  IL: " + BitConverter.ToString(il));
+        }
+    }
+}

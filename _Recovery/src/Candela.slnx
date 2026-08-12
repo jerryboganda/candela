@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/Web_References.OLoad.Reference.vb/">
+    <Project Path="Web_References.OLoad.Reference.vb/Web References.OLoad.Reference.vb.csproj" />
+  </Folder>
+  <Project Path="Autoalert/Autoalert.csproj" />
+  <Project Path="AxWMPLibShim/AxWMPLibShim.csproj" />
+  <Project Path="Candela.XmlSerializers/Candela.XmlSerializers.csproj" />
+  <Project Path="Candela/Candela.csproj" />
+  <Project Path="CandelaAuto/CandelaAuto.csproj" />
+  <Project Path="CandelaLicenseGen.Gui/CandelaLicenseGen.Gui.csproj" />
+  <Project Path="CandelaLicenseGen/CandelaLicenseGen.csproj" />
+  <Project Path="ConfigMessagingUtility/ConfigMessagingUtility.csproj" />
+  <Project Path="CustomActionData/CustomActionData.csproj" />
+  <Project Path="DAL.XmlSerializers/DAL.XmlSerializers.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="EncryptionClassLibrary/EncryptionClassLibrary.csproj" />
+  <Project Path="LsUserControls/LsUserControls.csproj" />
+  <Project Path="Model/Model.csproj" />
+  <Project Path="Program/Program.csproj" />
+  <Project Path="SMSUtility/SMSUtility.csproj" />
+  <Project Path="Utility/Utility.csproj" />
+</Solution>

@@ -1,0 +1,43 @@
+# ---- Build outputs ----
+bin/
+obj/
+out/
+*.user
+*.suo
+[Bb]uild[Ll]og.*
+*.tlog
+
+# ---- Original installer payload & redistributables (recovery source, not source code) ----
+*.msi
+setup.exe
+DotNetFX451/
+Crystal Reports for .NET Framework 4.0 32-bit/
+Crystal Reports for .NET Framework 4.0 64-bit/
+Microsoft Report Viewer/
+ReportViewer/
+SqlClrTypes_x64/
+SqlClrTypes_x86/
+SqlExpress2012/
+
+# ---- Recovery working folders (large binary payloads; source-of-truth lives in src/) ----
+_Recovery/extracted/
+_Recovery/RunCandela/
+_Recovery/dist/
+
+# ---- Database backups (large binaries) ----
+*.bak
+
+# ---- Logs / temp ----
+*.log
+_Recovery/build*.log
+
+# ---- OS / editor noise ----
+Thumbs.db
+Desktop.ini
+.vs/
+.idea/
+*.swp
+
+# NOTE: source code (_Recovery/src), docs, license generator sources, tools, and
+# _Recovery/License are committed. The compiled .rpt/.rdlc report files are kept
+# (they are the only copy). Build outputs are NOT committed.

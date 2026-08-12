@@ -1,0 +1,725 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Candela</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net462</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Candela.exe.licenses" />
+    <None Remove="Candela.rptgrnreport.rpt" />
+    <None Remove="Candela.rptMemberInfoShopWise.rpt" />
+    <None Remove="Candela.crptPosCashFlowClientReport3inch.rpt" />
+    <None Remove="Candela.rptPOImgs.rpt" />
+    <None Remove="Candela.crptPurchaseBatchWise.rpt" />
+    <None Remove="Candela.rptGTN.rpt" />
+    <None Remove="Candela.rptWOMaterials.rpt" />
+    <None Remove="Candela.rptGRNDateWiseReportMultiCurrency.rpt" />
+    <None Remove="Candela.rptCustomerPointsDetailed.rpt" />
+    <None Remove="Candela.rptCardStatus.rpt" />
+    <None Remove="Candela.crptStDiscount.rpt" />
+    <None Remove="Candela.rptCustomerOderNew.rpt" />
+    <None Remove="Candela.rptGTNPaymentReport.rpt" />
+    <None Remove="Candela.rptGiftCardReceipt.rpt" />
+    <None Remove="Candela.wholeSalesInvoice5Inch.rdlc" />
+    <None Remove="Candela.rptfor_Khadi.rdlc" />
+    <None Remove="Candela.rptInvoiceA4NPWithDiscPercnt.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyLC.rdlc" />
+    <None Remove="Candela.rptDaliySalesPositionReport.rpt" />
+    <None Remove="Candela.rptPOSCashDetail.rpt" />
+    <None Remove="Candela.crptPOSCashManagmentDetail.rpt" />
+    <None Remove="Candela.rptAdvanceOrderDetail.rpt" />
+    <None Remove="Candela.crptPurchaseNewWithOutCost.rpt" />
+    <None Remove="Candela.rptWorkOrder.rpt" />
+    <None Remove="Candela.rptMemberWelcome.rpt" />
+    <None Remove="Candela.FutureDateTransactionReport.rpt" />
+    <None Remove="Candela.rptCustomerReceipt.rpt" />
+    <None Remove="Candela.RptCustomerOrder.rpt" />
+    <None Remove="Candela.rptBatchManagement.rpt" />
+    <None Remove="Candela.rptProvisionalBill5Inch.rdlc" />
+    <None Remove="Candela.rptCustomInvoiceGroupA4-ATALFA-.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQty_WithTagPriceNptill.rdlc" />
+    <None Remove="Candela.rptA4GiftInvoice.rdlc" />
+    <None Remove="Candela.rptSaleInvoice-Cougar-.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyLC-Generation-.rdlc" />
+    <None Remove="Candela.Mall1GujranwalaA4withPriceQty.rdlc" />
+    <None Remove="Candela.rptShopClockWiseSales.rpt" />
+    <None Remove="Candela.crptShopStockAudit.rpt" />
+    <None Remove="Candela.crptPOSCashManagmentSkimmedDetail3inch.rpt" />
+    <None Remove="Candela.rptSimplifiedTaxInvoiceCustomerOrder.rpt" />
+    <None Remove="Candela.RptCustomerOrderSale.rpt" />
+    <None Remove="Candela.rptOrderAnalysisWithWO.rpt" />
+    <None Remove="Candela.rptCustomerPointsSummary.rpt" />
+    <None Remove="Candela.rptSalespersonSummary.rpt" />
+    <None Remove="Candela.rptTalkTimeInvoice.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyNP.rdlc" />
+    <None Remove="Candela.rptInvoiceA4_ForWarda.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPriceNP--With-full-Product-Name-.rdlc" />
+    <None Remove="Candela.rptInvoiceA4WithDisc-WholeSale-.rdlc" />
+    <None Remove="Candela.PurchaseOrder3Inch.rdlc" />
+    <None Remove="Candela.RptVendorLedger.rpt" />
+    <None Remove="Candela.rptPoManufacturer.rpt" />
+    <None Remove="Candela.rptMaterialIssuanceWithAttr.rpt" />
+    <None Remove="Candela.rptCustomerTransactionHistory.rpt" />
+    <None Remove="Candela.rptDiscountCoupons.rpt" />
+    <None Remove="Candela.rptInvoiceA4NPWithDisc.rdlc" />
+    <None Remove="Candela.rptInvoice5InchNPWithDisc.rdlc" />
+    <None Remove="Candela.rptSaleInvoice_ForNoriaRizvyia.rdlc" />
+    <None Remove="Candela.STR3InchNew.rdlc" />
+    <None Remove="Candela.rptCurrentInventoryReport.rpt" />
+    <None Remove="Candela.rptDateWiseSalesReport.rpt" />
+    <None Remove="Candela.rptZebraLabels.rpt" />
+    <None Remove="Candela.crptPOSCashManagmentSkimmedDetail.rpt" />
+    <None Remove="Candela.crptPosCashFlowSummaryReport.rpt" />
+    <None Remove="Candela.rptTaxInvoice3inchforMalaysia.rpt" />
+    <None Remove="Candela.rptShopSaleReport.rpt" />
+    <None Remove="Candela.crptNewPurchaseOrder.rpt" />
+    <None Remove="Candela.rptCustomerReceivableReport.rpt" />
+    <None Remove="Candela.CustomerCashReceipt3inch.rpt" />
+    <None Remove="Candela.CurrentInventoryReport.rdlc" />
+    <None Remove="Candela.rptKitchenBill.rdlc" />
+    <None Remove="Candela.rptInvoice3Inch.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyforChase.rdlc" />
+    <None Remove="Candela.18_Dec_09-A4-Candela-Invoice_Double.rdlc" />
+    <None Remove="Candela.rptInvoice5InchWithDiscPercnt.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPrice.rdlc" />
+    <None Remove="Candela.rptShopWiseSales.rpt" />
+    <None Remove="Candela.rptPurchaseInvoice.rpt" />
+    <None Remove="Candela.rptGRNDateWiseReport.rpt" />
+    <None Remove="Candela.rptDateWiseCCBanksReport.rpt" />
+    <None Remove="Candela.rptPOSCashManagement3inch.rpt" />
+    <None Remove="Candela.rptSalesTrendAnalysis.rpt" />
+    <None Remove="Candela.rptProductCodewithSupplier.rpt" />
+    <None Remove="Candela.crptNewPurchase.rpt" />
+    <None Remove="Candela.rptWoPlanCard.rpt" />
+    <None Remove="Candela.rptOrderAnalysis.rpt" />
+    <None Remove="Candela.rptMemberCamplaintHistory.rpt" />
+    <None Remove="Candela.rptMemberLetters.rpt" />
+    <None Remove="Candela.rptInvoice5InchWithDisc.rdlc" />
+    <None Remove="Candela.GrowPharma1.rdlc" />
+    <None Remove="Candela.ForTANABANA4inch.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTaxNP.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTax.rdlc" />
+    <None Remove="Candela.crptPurchaseOrderNew.rpt" />
+    <None Remove="Candela.rptUserSwapCard.rpt" />
+    <None Remove="Candela.crptJewelleryCertificate.rpt" />
+    <None Remove="Candela.rptPOReport.rpt" />
+    <None Remove="Candela.rptOperatorPayables.rpt" />
+    <None Remove="Candela.rptMaterialReturnDetail.rpt" />
+    <None Remove="Candela.rptControlDrug.rpt" />
+    <None Remove="Candela.crptStrSS.rpt" />
+    <None Remove="Candela.rptSTRLandscapeDetailProduction.rpt" />
+    <None Remove="Candela.rptSalesStickers.rdlc" />
+    <None Remove="Candela.rptInvoice3InchNP.rdlc" />
+    <None Remove="Candela.rptInvoice5InchWithDiscForMashroom.rdlc" />
+    <None Remove="Candela.rptInvoiceA4WithDiscPercnt.rdlc" />
+    <None Remove="Candela.rptInvoiceA4WithDisc-TagPrice.rdlc" />
+    <None Remove="Candela.rptInvoiceA4-WholeInvoice.rdlc" />
+    <None Remove="Candela.rptInvoice5InchWithPriceQty-Urdu.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPrice--With-full-Product-Name-.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithoutTagPriceAndDiscount.rdlc" />
+    <None Remove="Candela.rptInvoice5InchWithDisc-Ittfaq-traders-.rdlc" />
+    <None Remove="Candela.rptinvoice3inchwithdiscount-Izhar-Fabrics-.rdlc" />
+    <None Remove="Candela.3inchinvoicePriceandQtywithTenderSummary.rdlc" />
+    <None Remove="Candela.rptSaleInvoice-HomeDelivery-.rdlc" />
+    <None Remove="Candela.rptProductWiseSaleSummaryReport.rdlc" />
+    <None Remove="Candela.rptTourCompanyMonthly.rdlc" />
+    <None Remove="Candela.crptPurchaseOrderBal.rpt" />
+    <None Remove="Candela.RptCustomerReport.rpt" />
+    <None Remove="Candela.crptDispatchOrder.rpt" />
+    <None Remove="Candela.rptSimplifiedTaxInvoice.rpt" />
+    <None Remove="Candela.rptGST03.rpt" />
+    <None Remove="Candela.rptProductImg.rpt" />
+    <None Remove="Candela.rptProductCodeWithBatchNo.rpt" />
+    <None Remove="Candela.rptgrnSummary.rpt" />
+    <None Remove="Candela.rptgrnItemWiseReport.rpt" />
+    <None Remove="Candela.crptPOMatrix.rpt" />
+    <None Remove="Candela.rptcardDispatch.rpt" />
+    <None Remove="Candela.rptMembershipCards.rpt" />
+    <None Remove="Candela.rptMobileSecurityOverrideHistory.rpt" />
+    <None Remove="Candela.rptAdvanceOrderSummaryDetail.rpt" />
+    <None Remove="Candela.rptAdvaceOrderSummary.rpt" />
+    <None Remove="Candela.rptDailyZReport.rpt" />
+    <None Remove="Candela.rptTaxInvoice3inchforMalaysia.rdlc" />
+    <None Remove="Candela.wardrobe.rdlc" />
+    <None Remove="Candela.rptInvoice5Inch_Urdu.rdlc" />
+    <None Remove="Candela.rptInvoice4.7InchForModernBotiq.rdlc" />
+    <None Remove="Candela.GrowPharma.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPricePackQtyNP-WholeSale-.rdlc" />
+    <None Remove="Candela.rptinvoice3inchwithdiscount.rdlc" />
+    <None Remove="Candela.rpt3inchCustomerOrder.rdlc" />
+    <None Remove="Candela.rptSaleInvoice-Sadiq-Pharma-.rdlc" />
+    <None Remove="Candela.rptInvoiceA4WithDisc-TagPrice-Farid-Honda-Center-.rdlc" />
+    <None Remove="Candela.rptInvoiceA4WithDisc-IftikharBookDepot-.rdlc" />
+    <None Remove="Candela.rptStockExporter.rpt" />
+    <None Remove="Candela.rptShopWeekWiseSales.rpt" />
+    <None Remove="Candela.rptAgeingPayable.rpt" />
+    <None Remove="Candela.rptPOSCashManagement.rpt" />
+    <None Remove="Candela.rptDetailPOSCashManagement3inch.rpt" />
+    <None Remove="Candela.rptPoReportNew.rpt" />
+    <None Remove="Candela.rptDateWiseSupplierPayment.rpt" />
+    <None Remove="Candela.crptPurchaseOrderWithAttr.rpt" />
+    <None Remove="Candela.rptProductCostSheet.rpt" />
+    <None Remove="Candela.rptGTNSubReport.rpt" />
+    <None Remove="Candela.crptStrCrossTab.rpt" />
+    <None Remove="Candela.CustomerCashReceipt.rpt" />
+    <None Remove="Candela.crptStWithSKULandscape.rpt" />
+    <None Remove="Candela.CustomerReceiptReport.rpt" />
+    <None Remove="Candela.ShopCashTenders.rdlc" />
+    <None Remove="Candela.rptinvoice_ForJador.rdlc" />
+    <None Remove="Candela.rptInvoice5InchWithDiscForMascot.rdlc" />
+    <None Remove="Candela.DrugPharma.rdlc" />
+    <None Remove="Candela.rptInvoice5Inch-Fatima-Book-Center-.rdlc" />
+    <None Remove="Candela.Purchase3InchGRN.rdlc" />
+    <None Remove="Candela.strRequestReport3inch.rdlc" />
+    <None Remove="Candela.rptAgeingReceivable.rpt" />
+    <None Remove="Candela.PrintBarcodeForTour.rpt" />
+    <None Remove="Candela.PODiscountReport.rpt" />
+    <None Remove="Candela.rptMaterialReturn.rpt" />
+    <None Remove="Candela.rptMaterialIssue.rpt" />
+    <None Remove="Candela.rptCustomerComplaint.rpt" />
+    <None Remove="Candela.crptStWithSKU.rpt" />
+    <None Remove="Candela.rptMemberDiscountCoupons.rpt" />
+    <None Remove="Candela.DailyProductionSubReport.rpt" />
+    <None Remove="Candela.crptStrRequestReport.rpt" />
+    <None Remove="Candela.crptStDiscount_Rack.rpt" />
+    <None Remove="Candela.BatchRegisterSummary.rpt" />
+    <None Remove="Candela.rptProvisionalBill.rdlc" />
+    <None Remove="Candela.rptInvoiceA4.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPriceNptill--With-full-Product-Name-.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPrice.rdlc" />
+    <None Remove="Candela.3inchinvoicePriceandQtywithTenderSummary-Habitt-.rdlc" />
+    <None Remove="Candela.rptA4TourismReceipt.rdlc" />
+    <None Remove="Candela.CustomerOrderNew.rdlc" />
+    <None Remove="Candela.rptgrnsummaryReport.rpt" />
+    <None Remove="Candela.crptProduct.rpt" />
+    <None Remove="Candela.rptShopAuditing.rpt" />
+    <None Remove="Candela.crptShiftInventoryDetails.rpt" />
+    <None Remove="Candela.crptPosDayEndClosing3inchReport.rpt" />
+    <None Remove="Candela.rptCustomerOderNewSale.rpt" />
+    <None Remove="Candela.rptReturnMatrix.rpt" />
+    <None Remove="Candela.rptPurchaseInvoiceLandscape.rpt" />
+    <None Remove="Candela.rptEncryptedPriceLabels1.rpt" />
+    <None Remove="Candela.crptPurchaseWithAttr.rpt" />
+    <None Remove="Candela.rptWorkOrderCost.rpt" />
+    <None Remove="Candela.rptPayablesProduct.rpt" />
+    <None Remove="Candela.rptSaleByCampaign.rpt" />
+    <None Remove="Candela.rptCardwiseCustomerReport.rpt" />
+    <None Remove="Candela.crptStrPharmaManufacturerBatch.rpt" />
+    <None Remove="Candela.rpGftCardTransDetail.rpt" />
+    <None Remove="Candela.rptinvoice3inchwithdiscountedprice.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithTagPriceAndDiscount-Khaj-.rdlc" />
+    <None Remove="Candela.3inchDualInvoiceForMalaysiaSubReport2.rdlc" />
+    <None Remove="Candela.frmSalesByTourArrival.rdlc" />
+    <None Remove="Candela.PurchaseOrder3InchWithoutRate.rdlc" />
+    <None Remove="Candela.CustomerCash3Inch.rdlc" />
+    <None Remove="Candela.rptDateWiseBankDepositReport.rpt" />
+    <None Remove="Candela.crptWarehouseTransfer.rpt" />
+    <None Remove="Candela.crptPosDayEndClosingReport.rpt" />
+    <None Remove="Candela.crptPOSCashManagmentDetail3inch.rpt" />
+    <None Remove="Candela.rptEncryptedPriceLabels2.rpt" />
+    <None Remove="Candela.rptWOOperations.rpt" />
+    <None Remove="Candela.crptStrSS16.rpt" />
+    <None Remove="Candela.rptMembershipMailingLabel.rpt" />
+    <None Remove="Candela.3inchDualInvoiceForMalaysiaSubReport1.rdlc" />
+    <None Remove="Candela.rptSkimCash3Inch.rpt" />
+    <None Remove="Candela.POSCashDetail.rpt" />
+    <None Remove="Candela.crptExpenses.rpt" />
+    <None Remove="Candela.rptTaxSummaryReport.rpt" />
+    <None Remove="Candela.rptInvoice.rpt" />
+    <None Remove="Candela.rptWOInProcessMaterialCost.rpt" />
+    <None Remove="Candela.crptStrLocations.rpt" />
+    <None Remove="Candela.POSCashManagement.rdlc" />
+    <None Remove="Candela.rptSaleInvoiceUrduWithProductDiscount-With-full-Product-Name-.rdlc" />
+    <None Remove="Candela.rptSaleInvoiceUrdu.rdlc" />
+    <None Remove="Candela.rptInvoiceA4WithDisc.rdlc" />
+    <None Remove="Candela.rptInvoiceA4NP.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTenderLC.rdlc" />
+    <None Remove="Candela.rptPOSSaleDetail.rpt" />
+    <None Remove="Candela.crptPosCashFlowClientReport.rpt" />
+    <None Remove="Candela.crptAdvanceOrder.rpt" />
+    <None Remove="Candela.crptPurchaseOrder3Inch.rpt" />
+    <None Remove="Candela.rptProductBarcode.rpt" />
+    <None Remove="Candela.rptCustomerProfile.rpt" />
+    <None Remove="Candela.rptDateWiseCashTenderReport.rpt" />
+    <None Remove="Candela.POSCashManagementSkimmed.rdlc" />
+    <None Remove="Candela.rptOneLoadCardPrint.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQty.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPromoPointsLC.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPricePackQty-WholeSale-.rdlc" />
+    <None Remove="Candela.rptSaleInvoice-Servaid-.rdlc" />
+    <None Remove="Candela.rptSaleInvoice-Filter-House-.rdlc" />
+    <None Remove="Candela.rptSaleInvoice.rdlc" />
+    <None Remove="Candela.rptInvoice5InchWithDisc_LC.rdlc" />
+    <None Remove="Candela.crptPurchase.rpt" />
+    <None Remove="Candela.rptMemberClublist.rpt" />
+    <None Remove="Candela.rptreceivablepayable.rpt" />
+    <None Remove="Candela.rptBusinessWorth.rpt" />
+    <None Remove="Candela.rptCustomReportFreed.rpt" />
+    <None Remove="Candela.rptFullTaxInvoiceCustomerOrder.rpt" />
+    <None Remove="Candela.rptFullTaxInvoice.rpt" />
+    <None Remove="Candela.rptPoManufacturerwithrate.rpt" />
+    <None Remove="Candela.crptPurchaseWithPreviousCost.rpt" />
+    <None Remove="Candela.crptPurchase3Inch.rpt" />
+    <None Remove="Candela.LCMemberCards.rpt" />
+    <None Remove="Candela.crptSt.rpt" />
+    <None Remove="Candela.crptStrPharma.rpt" />
+    <None Remove="Candela.rptCustomerSaleSummary.rpt" />
+    <None Remove="Candela.rptCustomerOrderDetails.rpt" />
+    <None Remove="Candela.rptProductAudit.rpt" />
+    <None Remove="Candela.LoyaltygiftCard.rpt" />
+    <None Remove="Candela.rptSaleInvoiceCustomizeReport.rdlc" />
+    <None Remove="Candela.rptInvoice5Inch.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithTagPriceAndDiscount.rdlc" />
+    <None Remove="Candela.RptCustomerReport3inch.rdlc" />
+    <None Remove="Candela.rptCustomerSalesReport.rpt" />
+    <None Remove="Candela.rptSupplierPayment.rpt" />
+    <None Remove="Candela.rptPurchaseAndReturnLandscape.rpt" />
+    <None Remove="Candela.crptPurchaseOrder.rpt" />
+    <None Remove="Candela.crptPurchaseWithRacks.rpt" />
+    <None Remove="Candela.rptWOSequence.rpt" />
+    <None Remove="Candela.rptPrintGiftCards.rpt" />
+    <None Remove="Candela.rptCustomizeMembershipCards.rpt" />
+    <None Remove="Candela.POSDayEndClosing.rdlc" />
+    <None Remove="Candela.rptKitchenSummary.rdlc" />
+    <None Remove="Candela.rptInvoice5.35InchNPForABStore.rdlc" />
+    <None Remove="Candela.rptInvoice5InchNPWithDiscPercnt.rdlc" />
+    <None Remove="Candela.rptinvoice3inchwithdiscountandCustomerLedger.rdlc" />
+    <None Remove="Candela.rptA4CustomInvoice.rdlc" />
+    <None Remove="Candela.crptPurchaseNew.rpt" />
+    <None Remove="Candela.rptRevenueOtherIncome.rpt" />
+    <None Remove="Candela.rptSaleInvoicesWithFBRInfo.rpt" />
+    <None Remove="Candela.rptSalesExporter.rpt" />
+    <None Remove="Candela.crptPurchaseReturn.rpt" />
+    <None Remove="Candela.crptPurchaseOrderNewWitOutCost.rpt" />
+    <None Remove="Candela.rptProductCostSheetDetail.rpt" />
+    <None Remove="Candela.crptStrNew.rpt" />
+    <None Remove="Candela.crptStr3inch.rpt" />
+    <None Remove="Candela.BatchRegister.rpt" />
+    <None Remove="Candela.rptInvoice5InchNP.rdlc" />
+    <None Remove="Candela.rptInvoiceA4ForRoyalBedlinen.rdlc" />
+    <None Remove="Candela.rptInvoice4.45InchForCitiCenter.rdlc" />
+    <None Remove="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPrice--With-full-Product-Name-.rdlc" />
+    <None Remove="Candela.rptsaleinvoice-Arabic-.rdlc" />
+    <None Remove="Candela.rptSaleInvoiceMAzam.rdlc" />
+    <None Remove="Candela.3inchDualInvoiceForMalaysia.rdlc" />
+    <None Remove="Candela.rptSaleInvoice-Service-Sales-Corporation-Private--Limited-.rdlc" />
+    <None Remove="Candela.SaleInV5Inches_ForLCPoints.rdlc" />
+    <None Remove="Candela.rptInvoice3inchwithPriceQtyLC-SapphireNew-.rdlc" />
+    <EmbeddedResource Include="Candela.exe.licenses" LogicalName="Candela.exe.licenses" />
+    <EmbeddedResource Include="Candela.rptgrnreport.rpt" LogicalName="Candela.rptgrnreport.rpt" />
+    <EmbeddedResource Include="Candela.rptMemberInfoShopWise.rpt" LogicalName="Candela.rptMemberInfoShopWise.rpt" />
+    <EmbeddedResource Include="Candela.crptPosCashFlowClientReport3inch.rpt" LogicalName="Candela.crptPosCashFlowClientReport3inch.rpt" />
+    <EmbeddedResource Include="Candela.rptPOImgs.rpt" LogicalName="Candela.rptPOImgs.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseBatchWise.rpt" LogicalName="Candela.crptPurchaseBatchWise.rpt" />
+    <EmbeddedResource Include="Candela.rptGTN.rpt" LogicalName="Candela.rptGTN.rpt" />
+    <EmbeddedResource Include="Candela.rptWOMaterials.rpt" LogicalName="Candela.rptWOMaterials.rpt" />
+    <EmbeddedResource Include="Candela.rptGRNDateWiseReportMultiCurrency.rpt" LogicalName="Candela.rptGRNDateWiseReportMultiCurrency.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerPointsDetailed.rpt" LogicalName="Candela.rptCustomerPointsDetailed.rpt" />
+    <EmbeddedResource Include="Candela.rptCardStatus.rpt" LogicalName="Candela.rptCardStatus.rpt" />
+    <EmbeddedResource Include="Candela.crptStDiscount.rpt" LogicalName="Candela.crptStDiscount.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerOderNew.rpt" LogicalName="Candela.rptCustomerOderNew.rpt" />
+    <EmbeddedResource Include="Candela.rptGTNPaymentReport.rpt" LogicalName="Candela.rptGTNPaymentReport.rpt" />
+    <EmbeddedResource Include="Candela.rptGiftCardReceipt.rpt" LogicalName="Candela.rptGiftCardReceipt.rpt" />
+    <EmbeddedResource Include="Candela.wholeSalesInvoice5Inch.rdlc" LogicalName="Candela.wholeSalesInvoice5Inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptfor_Khadi.rdlc" LogicalName="Candela.rptfor_Khadi.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4NPWithDiscPercnt.rdlc" LogicalName="Candela.rptInvoiceA4NPWithDiscPercnt.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyLC.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyLC.rdlc" />
+    <EmbeddedResource Include="Candela.rptDaliySalesPositionReport.rpt" LogicalName="Candela.rptDaliySalesPositionReport.rpt" />
+    <EmbeddedResource Include="Candela.rptPOSCashDetail.rpt" LogicalName="Candela.rptPOSCashDetail.rpt" />
+    <EmbeddedResource Include="Candela.crptPOSCashManagmentDetail.rpt" LogicalName="Candela.crptPOSCashManagmentDetail.rpt" />
+    <EmbeddedResource Include="Candela.rptAdvanceOrderDetail.rpt" LogicalName="Candela.rptAdvanceOrderDetail.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseNewWithOutCost.rpt" LogicalName="Candela.crptPurchaseNewWithOutCost.rpt" />
+    <EmbeddedResource Include="Candela.rptWorkOrder.rpt" LogicalName="Candela.rptWorkOrder.rpt" />
+    <EmbeddedResource Include="Candela.rptMemberWelcome.rpt" LogicalName="Candela.rptMemberWelcome.rpt" />
+    <EmbeddedResource Include="Candela.FutureDateTransactionReport.rpt" LogicalName="Candela.FutureDateTransactionReport.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerReceipt.rpt" LogicalName="Candela.rptCustomerReceipt.rpt" />
+    <EmbeddedResource Include="Candela.RptCustomerOrder.rpt" LogicalName="Candela.RptCustomerOrder.rpt" />
+    <EmbeddedResource Include="Candela.rptBatchManagement.rpt" LogicalName="Candela.rptBatchManagement.rpt" />
+    <EmbeddedResource Include="Candela.rptProvisionalBill5Inch.rdlc" LogicalName="Candela.rptProvisionalBill5Inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptCustomInvoiceGroupA4-ATALFA-.rdlc" LogicalName="Candela.rptCustomInvoiceGroupA4(ATALFA).rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQty_WithTagPriceNptill.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQty_WithTagPriceNptill.rdlc" />
+    <EmbeddedResource Include="Candela.rptA4GiftInvoice.rdlc" LogicalName="Candela.rptA4GiftInvoice.rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice-Cougar-.rdlc" LogicalName="Candela.rptSaleInvoice(Cougar).rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyLC-Generation-.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyLC(Generation).rdlc" />
+    <EmbeddedResource Include="Candela.Mall1GujranwalaA4withPriceQty.rdlc" LogicalName="Candela.Mall1GujranwalaA4withPriceQty.rdlc" />
+    <EmbeddedResource Include="Candela.rptShopClockWiseSales.rpt" LogicalName="Candela.rptShopClockWiseSales.rpt" />
+    <EmbeddedResource Include="Candela.crptShopStockAudit.rpt" LogicalName="Candela.crptShopStockAudit.rpt" />
+    <EmbeddedResource Include="Candela.crptPOSCashManagmentSkimmedDetail3inch.rpt" LogicalName="Candela.crptPOSCashManagmentSkimmedDetail3inch.rpt" />
+    <EmbeddedResource Include="Candela.rptSimplifiedTaxInvoiceCustomerOrder.rpt" LogicalName="Candela.rptSimplifiedTaxInvoiceCustomerOrder.rpt" />
+    <EmbeddedResource Include="Candela.RptCustomerOrderSale.rpt" LogicalName="Candela.RptCustomerOrderSale.rpt" />
+    <EmbeddedResource Include="Candela.rptOrderAnalysisWithWO.rpt" LogicalName="Candela.rptOrderAnalysisWithWO.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerPointsSummary.rpt" LogicalName="Candela.rptCustomerPointsSummary.rpt" />
+    <EmbeddedResource Include="Candela.rptSalespersonSummary.rpt" LogicalName="Candela.rptSalespersonSummary.rpt" />
+    <EmbeddedResource Include="Candela.rptTalkTimeInvoice.rdlc" LogicalName="Candela.rptTalkTimeInvoice.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyNP.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyNP.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4_ForWarda.rdlc" LogicalName="Candela.rptInvoiceA4_ForWarda.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPriceNP--With-full-Product-Name-.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPriceNP (With full Product Name).rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4WithDisc-WholeSale-.rdlc" LogicalName="Candela.rptInvoiceA4WithDisc(WholeSale).rdlc" />
+    <EmbeddedResource Include="Candela.PurchaseOrder3Inch.rdlc" LogicalName="Candela.PurchaseOrder3Inch.rdlc" />
+    <EmbeddedResource Include="Candela.RptVendorLedger.rpt" LogicalName="Candela.RptVendorLedger.rpt" />
+    <EmbeddedResource Include="Candela.rptPoManufacturer.rpt" LogicalName="Candela.rptPoManufacturer.rpt" />
+    <EmbeddedResource Include="Candela.rptMaterialIssuanceWithAttr.rpt" LogicalName="Candela.rptMaterialIssuanceWithAttr.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerTransactionHistory.rpt" LogicalName="Candela.rptCustomerTransactionHistory.rpt" />
+    <EmbeddedResource Include="Candela.rptDiscountCoupons.rpt" LogicalName="Candela.rptDiscountCoupons.rpt" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4NPWithDisc.rdlc" LogicalName="Candela.rptInvoiceA4NPWithDisc.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchNPWithDisc.rdlc" LogicalName="Candela.rptInvoice5InchNPWithDisc.rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice_ForNoriaRizvyia.rdlc" LogicalName="Candela.rptSaleInvoice_ForNoriaRizvyia.rdlc" />
+    <EmbeddedResource Include="Candela.STR3InchNew.rdlc" LogicalName="Candela.STR3InchNew.rdlc" />
+    <EmbeddedResource Include="Candela.rptCurrentInventoryReport.rpt" LogicalName="Candela.rptCurrentInventoryReport.rpt" />
+    <EmbeddedResource Include="Candela.rptDateWiseSalesReport.rpt" LogicalName="Candela.rptDateWiseSalesReport.rpt" />
+    <EmbeddedResource Include="Candela.rptZebraLabels.rpt" LogicalName="Candela.rptZebraLabels.rpt" />
+    <EmbeddedResource Include="Candela.crptPOSCashManagmentSkimmedDetail.rpt" LogicalName="Candela.crptPOSCashManagmentSkimmedDetail.rpt" />
+    <EmbeddedResource Include="Candela.crptPosCashFlowSummaryReport.rpt" LogicalName="Candela.crptPosCashFlowSummaryReport.rpt" />
+    <EmbeddedResource Include="Candela.rptTaxInvoice3inchforMalaysia.rpt" LogicalName="Candela.rptTaxInvoice3inchforMalaysia.rpt" />
+    <EmbeddedResource Include="Candela.rptShopSaleReport.rpt" LogicalName="Candela.rptShopSaleReport.rpt" />
+    <EmbeddedResource Include="Candela.crptNewPurchaseOrder.rpt" LogicalName="Candela.crptNewPurchaseOrder.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerReceivableReport.rpt" LogicalName="Candela.rptCustomerReceivableReport.rpt" />
+    <EmbeddedResource Include="Candela.CustomerCashReceipt3inch.rpt" LogicalName="Candela.CustomerCashReceipt3inch.rpt" />
+    <EmbeddedResource Include="Candela.CurrentInventoryReport.rdlc" LogicalName="Candela.CurrentInventoryReport.rdlc" />
+    <EmbeddedResource Include="Candela.rptKitchenBill.rdlc" LogicalName="Candela.rptKitchenBill.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3Inch.rdlc" LogicalName="Candela.rptInvoice3Inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyforChase.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyforChase.rdlc" />
+    <EmbeddedResource Include="Candela.18_Dec_09-A4-Candela-Invoice_Double.rdlc" LogicalName="Candela.18_Dec_09 A4-Candela Invoice_Double.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchWithDiscPercnt.rdlc" LogicalName="Candela.rptInvoice5InchWithDiscPercnt.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPrice.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPrice.rdlc" />
+    <EmbeddedResource Include="Candela.rptShopWiseSales.rpt" LogicalName="Candela.rptShopWiseSales.rpt" />
+    <EmbeddedResource Include="Candela.rptPurchaseInvoice.rpt" LogicalName="Candela.rptPurchaseInvoice.rpt" />
+    <EmbeddedResource Include="Candela.rptGRNDateWiseReport.rpt" LogicalName="Candela.rptGRNDateWiseReport.rpt" />
+    <EmbeddedResource Include="Candela.rptDateWiseCCBanksReport.rpt" LogicalName="Candela.rptDateWiseCCBanksReport.rpt" />
+    <EmbeddedResource Include="Candela.rptPOSCashManagement3inch.rpt" LogicalName="Candela.rptPOSCashManagement3inch.rpt" />
+    <EmbeddedResource Include="Candela.rptSalesTrendAnalysis.rpt" LogicalName="Candela.rptSalesTrendAnalysis.rpt" />
+    <EmbeddedResource Include="Candela.rptProductCodewithSupplier.rpt" LogicalName="Candela.rptProductCodewithSupplier.rpt" />
+    <EmbeddedResource Include="Candela.crptNewPurchase.rpt" LogicalName="Candela.crptNewPurchase.rpt" />
+    <EmbeddedResource Include="Candela.rptWoPlanCard.rpt" LogicalName="Candela.rptWoPlanCard.rpt" />
+    <EmbeddedResource Include="Candela.rptOrderAnalysis.rpt" LogicalName="Candela.rptOrderAnalysis.rpt" />
+    <EmbeddedResource Include="Candela.rptMemberCamplaintHistory.rpt" LogicalName="Candela.rptMemberCamplaintHistory.rpt" />
+    <EmbeddedResource Include="Candela.rptMemberLetters.rpt" LogicalName="Candela.rptMemberLetters.rpt" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchWithDisc.rdlc" LogicalName="Candela.rptInvoice5InchWithDisc.rdlc" />
+    <EmbeddedResource Include="Candela.GrowPharma1.rdlc" LogicalName="Candela.GrowPharma1.rdlc" />
+    <EmbeddedResource Include="Candela.ForTANABANA4inch.rdlc" LogicalName="Candela.ForTANABANA4inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTaxNP.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTaxNP.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTax.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTax.rdlc" />
+    <EmbeddedResource Include="Candela.crptPurchaseOrderNew.rpt" LogicalName="Candela.crptPurchaseOrderNew.rpt" />
+    <EmbeddedResource Include="Candela.rptUserSwapCard.rpt" LogicalName="Candela.rptUserSwapCard.rpt" />
+    <EmbeddedResource Include="Candela.crptJewelleryCertificate.rpt" LogicalName="Candela.crptJewelleryCertificate.rpt" />
+    <EmbeddedResource Include="Candela.rptPOReport.rpt" LogicalName="Candela.rptPOReport.rpt" />
+    <EmbeddedResource Include="Candela.rptOperatorPayables.rpt" LogicalName="Candela.rptOperatorPayables.rpt" />
+    <EmbeddedResource Include="Candela.rptMaterialReturnDetail.rpt" LogicalName="Candela.rptMaterialReturnDetail.rpt" />
+    <EmbeddedResource Include="Candela.rptControlDrug.rpt" LogicalName="Candela.rptControlDrug.rpt" />
+    <EmbeddedResource Include="Candela.crptStrSS.rpt" LogicalName="Candela.crptStrSS.rpt" />
+    <EmbeddedResource Include="Candela.rptSTRLandscapeDetailProduction.rpt" LogicalName="Candela.rptSTRLandscapeDetailProduction.rpt" />
+    <EmbeddedResource Include="Candela.rptSalesStickers.rdlc" LogicalName="Candela.rptSalesStickers.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchNP.rdlc" LogicalName="Candela.rptInvoice3InchNP.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchWithDiscForMashroom.rdlc" LogicalName="Candela.rptInvoice5InchWithDiscForMashroom.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4WithDiscPercnt.rdlc" LogicalName="Candela.rptInvoiceA4WithDiscPercnt.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4WithDisc-TagPrice.rdlc" LogicalName="Candela.rptInvoiceA4WithDisc&amp;TagPrice.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4-WholeInvoice.rdlc" LogicalName="Candela.rptInvoiceA4-WholeInvoice.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchWithPriceQty-Urdu.rdlc" LogicalName="Candela.rptInvoice5InchWithPriceQty-Urdu.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPrice--With-full-Product-Name-.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPrice (With full Product Name).rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithoutTagPriceAndDiscount.rdlc" LogicalName="Candela.rptInvoice3InchWithoutTagPriceAndDiscount.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchWithDisc-Ittfaq-traders-.rdlc" LogicalName="Candela.rptInvoice5InchWithDisc(Ittfaq traders).rdlc" />
+    <EmbeddedResource Include="Candela.rptinvoice3inchwithdiscount-Izhar-Fabrics-.rdlc" LogicalName="Candela.rptinvoice3inchwithdiscount(Izhar Fabrics).rdlc" />
+    <EmbeddedResource Include="Candela.3inchinvoicePriceandQtywithTenderSummary.rdlc" LogicalName="Candela.3inchinvoicePriceandQtywithTenderSummary.rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice-HomeDelivery-.rdlc" LogicalName="Candela.rptSaleInvoice(HomeDelivery).rdlc" />
+    <EmbeddedResource Include="Candela.rptProductWiseSaleSummaryReport.rdlc" LogicalName="Candela.rptProductWiseSaleSummaryReport.rdlc" />
+    <EmbeddedResource Include="Candela.rptTourCompanyMonthly.rdlc" LogicalName="Candela.rptTourCompanyMonthly.rdlc" />
+    <EmbeddedResource Include="Candela.crptPurchaseOrderBal.rpt" LogicalName="Candela.crptPurchaseOrderBal.rpt" />
+    <EmbeddedResource Include="Candela.RptCustomerReport.rpt" LogicalName="Candela.RptCustomerReport.rpt" />
+    <EmbeddedResource Include="Candela.crptDispatchOrder.rpt" LogicalName="Candela.crptDispatchOrder.rpt" />
+    <EmbeddedResource Include="Candela.rptSimplifiedTaxInvoice.rpt" LogicalName="Candela.rptSimplifiedTaxInvoice.rpt" />
+    <EmbeddedResource Include="Candela.rptGST03.rpt" LogicalName="Candela.rptGST03.rpt" />
+    <EmbeddedResource Include="Candela.rptProductImg.rpt" LogicalName="Candela.rptProductImg.rpt" />
+    <EmbeddedResource Include="Candela.rptProductCodeWithBatchNo.rpt" LogicalName="Candela.rptProductCodeWithBatchNo.rpt" />
+    <EmbeddedResource Include="Candela.rptgrnSummary.rpt" LogicalName="Candela.rptgrnSummary.rpt" />
+    <EmbeddedResource Include="Candela.rptgrnItemWiseReport.rpt" LogicalName="Candela.rptgrnItemWiseReport.rpt" />
+    <EmbeddedResource Include="Candela.crptPOMatrix.rpt" LogicalName="Candela.crptPOMatrix.rpt" />
+    <EmbeddedResource Include="Candela.rptcardDispatch.rpt" LogicalName="Candela.rptcardDispatch.rpt" />
+    <EmbeddedResource Include="Candela.rptMembershipCards.rpt" LogicalName="Candela.rptMembershipCards.rpt" />
+    <EmbeddedResource Include="Candela.rptMobileSecurityOverrideHistory.rpt" LogicalName="Candela.rptMobileSecurityOverrideHistory.rpt" />
+    <EmbeddedResource Include="Candela.rptAdvanceOrderSummaryDetail.rpt" LogicalName="Candela.rptAdvanceOrderSummaryDetail.rpt" />
+    <EmbeddedResource Include="Candela.rptAdvaceOrderSummary.rpt" LogicalName="Candela.rptAdvaceOrderSummary.rpt" />
+    <EmbeddedResource Include="Candela.rptDailyZReport.rpt" LogicalName="Candela.rptDailyZReport.rpt" />
+    <EmbeddedResource Include="Candela.rptTaxInvoice3inchforMalaysia.rdlc" LogicalName="Candela.rptTaxInvoice3inchforMalaysia.rdlc" />
+    <EmbeddedResource Include="Candela.wardrobe.rdlc" LogicalName="Candela.wardrobe.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5Inch_Urdu.rdlc" LogicalName="Candela.rptInvoice5Inch_Urdu.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice4.7InchForModernBotiq.rdlc" LogicalName="Candela.rptInvoice4.7InchForModernBotiq.rdlc" />
+    <EmbeddedResource Include="Candela.GrowPharma.rdlc" LogicalName="Candela.GrowPharma.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPricePackQtyNP-WholeSale-.rdlc" LogicalName="Candela.rptInvoice3InchWithPricePackQtyNP(WholeSale).rdlc" />
+    <EmbeddedResource Include="Candela.rptinvoice3inchwithdiscount.rdlc" LogicalName="Candela.rptinvoice3inchwithdiscount.rdlc" />
+    <EmbeddedResource Include="Candela.rpt3inchCustomerOrder.rdlc" LogicalName="Candela.rpt3inchCustomerOrder.rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice-Sadiq-Pharma-.rdlc" LogicalName="Candela.rptSaleInvoice(Sadiq Pharma).rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4WithDisc-TagPrice-Farid-Honda-Center-.rdlc" LogicalName="Candela.rptInvoiceA4WithDisc&amp;TagPrice(Farid Honda Center).rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4WithDisc-IftikharBookDepot-.rdlc" LogicalName="Candela.rptInvoiceA4WithDisc(IftikharBookDepot).rdlc" />
+    <EmbeddedResource Include="Candela.rptStockExporter.rpt" LogicalName="Candela.rptStockExporter.rpt" />
+    <EmbeddedResource Include="Candela.rptShopWeekWiseSales.rpt" LogicalName="Candela.rptShopWeekWiseSales.rpt" />
+    <EmbeddedResource Include="Candela.rptAgeingPayable.rpt" LogicalName="Candela.rptAgeingPayable.rpt" />
+    <EmbeddedResource Include="Candela.rptPOSCashManagement.rpt" LogicalName="Candela.rptPOSCashManagement.rpt" />
+    <EmbeddedResource Include="Candela.rptDetailPOSCashManagement3inch.rpt" LogicalName="Candela.rptDetailPOSCashManagement3inch.rpt" />
+    <EmbeddedResource Include="Candela.rptPoReportNew.rpt" LogicalName="Candela.rptPoReportNew.rpt" />
+    <EmbeddedResource Include="Candela.rptDateWiseSupplierPayment.rpt" LogicalName="Candela.rptDateWiseSupplierPayment.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseOrderWithAttr.rpt" LogicalName="Candela.crptPurchaseOrderWithAttr.rpt" />
+    <EmbeddedResource Include="Candela.rptProductCostSheet.rpt" LogicalName="Candela.rptProductCostSheet.rpt" />
+    <EmbeddedResource Include="Candela.rptGTNSubReport.rpt" LogicalName="Candela.rptGTNSubReport.rpt" />
+    <EmbeddedResource Include="Candela.crptStrCrossTab.rpt" LogicalName="Candela.crptStrCrossTab.rpt" />
+    <EmbeddedResource Include="Candela.CustomerCashReceipt.rpt" LogicalName="Candela.CustomerCashReceipt.rpt" />
+    <EmbeddedResource Include="Candela.crptStWithSKULandscape.rpt" LogicalName="Candela.crptStWithSKULandscape.rpt" />
+    <EmbeddedResource Include="Candela.CustomerReceiptReport.rpt" LogicalName="Candela.CustomerReceiptReport.rpt" />
+    <EmbeddedResource Include="Candela.ShopCashTenders.rdlc" LogicalName="Candela.ShopCashTenders.rdlc" />
+    <EmbeddedResource Include="Candela.rptinvoice_ForJador.rdlc" LogicalName="Candela.rptinvoice_ForJador.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchWithDiscForMascot.rdlc" LogicalName="Candela.rptInvoice5InchWithDiscForMascot.rdlc" />
+    <EmbeddedResource Include="Candela.DrugPharma.rdlc" LogicalName="Candela.DrugPharma.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5Inch-Fatima-Book-Center-.rdlc" LogicalName="Candela.rptInvoice5Inch(Fatima Book Center).rdlc" />
+    <EmbeddedResource Include="Candela.Purchase3InchGRN.rdlc" LogicalName="Candela.Purchase3InchGRN.rdlc" />
+    <EmbeddedResource Include="Candela.strRequestReport3inch.rdlc" LogicalName="Candela.strRequestReport3inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptAgeingReceivable.rpt" LogicalName="Candela.rptAgeingReceivable.rpt" />
+    <EmbeddedResource Include="Candela.PrintBarcodeForTour.rpt" LogicalName="Candela.PrintBarcodeForTour.rpt" />
+    <EmbeddedResource Include="Candela.PODiscountReport.rpt" LogicalName="Candela.PODiscountReport.rpt" />
+    <EmbeddedResource Include="Candela.rptMaterialReturn.rpt" LogicalName="Candela.rptMaterialReturn.rpt" />
+    <EmbeddedResource Include="Candela.rptMaterialIssue.rpt" LogicalName="Candela.rptMaterialIssue.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerComplaint.rpt" LogicalName="Candela.rptCustomerComplaint.rpt" />
+    <EmbeddedResource Include="Candela.crptStWithSKU.rpt" LogicalName="Candela.crptStWithSKU.rpt" />
+    <EmbeddedResource Include="Candela.rptMemberDiscountCoupons.rpt" LogicalName="Candela.rptMemberDiscountCoupons.rpt" />
+    <EmbeddedResource Include="Candela.DailyProductionSubReport.rpt" LogicalName="Candela.DailyProductionSubReport.rpt" />
+    <EmbeddedResource Include="Candela.crptStrRequestReport.rpt" LogicalName="Candela.crptStrRequestReport.rpt" />
+    <EmbeddedResource Include="Candela.crptStDiscount_Rack.rpt" LogicalName="Candela.crptStDiscount_Rack.rpt" />
+    <EmbeddedResource Include="Candela.BatchRegisterSummary.rpt" LogicalName="Candela.BatchRegisterSummary.rpt" />
+    <EmbeddedResource Include="Candela.rptProvisionalBill.rdlc" LogicalName="Candela.rptProvisionalBill.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4.rdlc" LogicalName="Candela.rptInvoiceA4.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPriceNptill--With-full-Product-Name-.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPriceNptill (With full Product Name).rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPrice.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTax_WithoutTagPrice.rdlc" />
+    <EmbeddedResource Include="Candela.3inchinvoicePriceandQtywithTenderSummary-Habitt-.rdlc" LogicalName="Candela.3inchinvoicePriceandQtywithTenderSummary(Habitt).rdlc" />
+    <EmbeddedResource Include="Candela.rptA4TourismReceipt.rdlc" LogicalName="Candela.rptA4TourismReceipt.rdlc" />
+    <EmbeddedResource Include="Candela.CustomerOrderNew.rdlc" LogicalName="Candela.CustomerOrderNew.rdlc" />
+    <EmbeddedResource Include="Candela.rptgrnsummaryReport.rpt" LogicalName="Candela.rptgrnsummaryReport.rpt" />
+    <EmbeddedResource Include="Candela.crptProduct.rpt" LogicalName="Candela.crptProduct.rpt" />
+    <EmbeddedResource Include="Candela.rptShopAuditing.rpt" LogicalName="Candela.rptShopAuditing.rpt" />
+    <EmbeddedResource Include="Candela.crptShiftInventoryDetails.rpt" LogicalName="Candela.crptShiftInventoryDetails.rpt" />
+    <EmbeddedResource Include="Candela.crptPosDayEndClosing3inchReport.rpt" LogicalName="Candela.crptPosDayEndClosing3inchReport.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerOderNewSale.rpt" LogicalName="Candela.rptCustomerOderNewSale.rpt" />
+    <EmbeddedResource Include="Candela.rptReturnMatrix.rpt" LogicalName="Candela.rptReturnMatrix.rpt" />
+    <EmbeddedResource Include="Candela.rptPurchaseInvoiceLandscape.rpt" LogicalName="Candela.rptPurchaseInvoiceLandscape.rpt" />
+    <EmbeddedResource Include="Candela.rptEncryptedPriceLabels1.rpt" LogicalName="Candela.rptEncryptedPriceLabels1.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseWithAttr.rpt" LogicalName="Candela.crptPurchaseWithAttr.rpt" />
+    <EmbeddedResource Include="Candela.rptWorkOrderCost.rpt" LogicalName="Candela.rptWorkOrderCost.rpt" />
+    <EmbeddedResource Include="Candela.rptPayablesProduct.rpt" LogicalName="Candela.rptPayablesProduct.rpt" />
+    <EmbeddedResource Include="Candela.rptSaleByCampaign.rpt" LogicalName="Candela.rptSaleByCampaign.rpt" />
+    <EmbeddedResource Include="Candela.rptCardwiseCustomerReport.rpt" LogicalName="Candela.rptCardwiseCustomerReport.rpt" />
+    <EmbeddedResource Include="Candela.crptStrPharmaManufacturerBatch.rpt" LogicalName="Candela.crptStrPharmaManufacturerBatch.rpt" />
+    <EmbeddedResource Include="Candela.rpGftCardTransDetail.rpt" LogicalName="Candela.rpGftCardTransDetail.rpt" />
+    <EmbeddedResource Include="Candela.rptinvoice3inchwithdiscountedprice.rdlc" LogicalName="Candela.rptinvoice3inchwithdiscountedprice.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithTagPriceAndDiscount-Khaj-.rdlc" LogicalName="Candela.rptInvoice3InchWithTagPriceAndDiscount(Khaj).rdlc" />
+    <EmbeddedResource Include="Candela.3inchDualInvoiceForMalaysiaSubReport2.rdlc" LogicalName="Candela.3inchDualInvoiceForMalaysiaSubReport2.rdlc" />
+    <EmbeddedResource Include="Candela.frmSalesByTourArrival.rdlc" LogicalName="Candela.frmSalesByTourArrival.rdlc" />
+    <EmbeddedResource Include="Candela.PurchaseOrder3InchWithoutRate.rdlc" LogicalName="Candela.PurchaseOrder3InchWithoutRate.rdlc" />
+    <EmbeddedResource Include="Candela.CustomerCash3Inch.rdlc" LogicalName="Candela.CustomerCash3Inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptDateWiseBankDepositReport.rpt" LogicalName="Candela.rptDateWiseBankDepositReport.rpt" />
+    <EmbeddedResource Include="Candela.crptWarehouseTransfer.rpt" LogicalName="Candela.crptWarehouseTransfer.rpt" />
+    <EmbeddedResource Include="Candela.crptPosDayEndClosingReport.rpt" LogicalName="Candela.crptPosDayEndClosingReport.rpt" />
+    <EmbeddedResource Include="Candela.crptPOSCashManagmentDetail3inch.rpt" LogicalName="Candela.crptPOSCashManagmentDetail3inch.rpt" />
+    <EmbeddedResource Include="Candela.rptEncryptedPriceLabels2.rpt" LogicalName="Candela.rptEncryptedPriceLabels2.rpt" />
+    <EmbeddedResource Include="Candela.rptWOOperations.rpt" LogicalName="Candela.rptWOOperations.rpt" />
+    <EmbeddedResource Include="Candela.crptStrSS16.rpt" LogicalName="Candela.crptStrSS16.rpt" />
+    <EmbeddedResource Include="Candela.rptMembershipMailingLabel.rpt" LogicalName="Candela.rptMembershipMailingLabel.rpt" />
+    <EmbeddedResource Include="Candela.3inchDualInvoiceForMalaysiaSubReport1.rdlc" LogicalName="Candela.3inchDualInvoiceForMalaysiaSubReport1.rdlc" />
+    <EmbeddedResource Include="Candela.rptSkimCash3Inch.rpt" LogicalName="Candela.rptSkimCash3Inch.rpt" />
+    <EmbeddedResource Include="Candela.POSCashDetail.rpt" LogicalName="Candela.POSCashDetail.rpt" />
+    <EmbeddedResource Include="Candela.crptExpenses.rpt" LogicalName="Candela.crptExpenses.rpt" />
+    <EmbeddedResource Include="Candela.rptTaxSummaryReport.rpt" LogicalName="Candela.rptTaxSummaryReport.rpt" />
+    <EmbeddedResource Include="Candela.rptInvoice.rpt" LogicalName="Candela.rptInvoice.rpt" />
+    <EmbeddedResource Include="Candela.rptWOInProcessMaterialCost.rpt" LogicalName="Candela.rptWOInProcessMaterialCost.rpt" />
+    <EmbeddedResource Include="Candela.crptStrLocations.rpt" LogicalName="Candela.crptStrLocations.rpt" />
+    <EmbeddedResource Include="Candela.POSCashManagement.rdlc" LogicalName="Candela.POSCashManagement.rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoiceUrduWithProductDiscount-With-full-Product-Name-.rdlc" LogicalName="Candela.rptSaleInvoiceUrduWithProductDiscount(With full Product Name).rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoiceUrdu.rdlc" LogicalName="Candela.rptSaleInvoiceUrdu.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4WithDisc.rdlc" LogicalName="Candela.rptInvoiceA4WithDisc.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4NP.rdlc" LogicalName="Candela.rptInvoiceA4NP.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTenderLC.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTenderLC.rdlc" />
+    <EmbeddedResource Include="Candela.rptPOSSaleDetail.rpt" LogicalName="Candela.rptPOSSaleDetail.rpt" />
+    <EmbeddedResource Include="Candela.crptPosCashFlowClientReport.rpt" LogicalName="Candela.crptPosCashFlowClientReport.rpt" />
+    <EmbeddedResource Include="Candela.crptAdvanceOrder.rpt" LogicalName="Candela.crptAdvanceOrder.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseOrder3Inch.rpt" LogicalName="Candela.crptPurchaseOrder3Inch.rpt" />
+    <EmbeddedResource Include="Candela.rptProductBarcode.rpt" LogicalName="Candela.rptProductBarcode.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerProfile.rpt" LogicalName="Candela.rptCustomerProfile.rpt" />
+    <EmbeddedResource Include="Candela.rptDateWiseCashTenderReport.rpt" LogicalName="Candela.rptDateWiseCashTenderReport.rpt" />
+    <EmbeddedResource Include="Candela.POSCashManagementSkimmed.rdlc" LogicalName="Candela.POSCashManagementSkimmed.rdlc" />
+    <EmbeddedResource Include="Candela.rptOneLoadCardPrint.rdlc" LogicalName="Candela.rptOneLoadCardPrint.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQty.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQty.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPromoPointsLC.rdlc" LogicalName="Candela.rptInvoice3InchWithPromoPointsLC.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPricePackQty-WholeSale-.rdlc" LogicalName="Candela.rptInvoice3InchWithPricePackQty(WholeSale).rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice-Servaid-.rdlc" LogicalName="Candela.rptSaleInvoice(Servaid).rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice-Filter-House-.rdlc" LogicalName="Candela.rptSaleInvoice(Filter House).rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice.rdlc" LogicalName="Candela.rptSaleInvoice.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchWithDisc_LC.rdlc" LogicalName="Candela.rptInvoice5InchWithDisc_LC.rdlc" />
+    <EmbeddedResource Include="Candela.crptPurchase.rpt" LogicalName="Candela.crptPurchase.rpt" />
+    <EmbeddedResource Include="Candela.rptMemberClublist.rpt" LogicalName="Candela.rptMemberClublist.rpt" />
+    <EmbeddedResource Include="Candela.rptreceivablepayable.rpt" LogicalName="Candela.rptreceivablepayable.rpt" />
+    <EmbeddedResource Include="Candela.rptBusinessWorth.rpt" LogicalName="Candela.rptBusinessWorth.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomReportFreed.rpt" LogicalName="Candela.rptCustomReportFreed.rpt" />
+    <EmbeddedResource Include="Candela.rptFullTaxInvoiceCustomerOrder.rpt" LogicalName="Candela.rptFullTaxInvoiceCustomerOrder.rpt" />
+    <EmbeddedResource Include="Candela.rptFullTaxInvoice.rpt" LogicalName="Candela.rptFullTaxInvoice.rpt" />
+    <EmbeddedResource Include="Candela.rptPoManufacturerwithrate.rpt" LogicalName="Candela.rptPoManufacturerwithrate.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseWithPreviousCost.rpt" LogicalName="Candela.crptPurchaseWithPreviousCost.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchase3Inch.rpt" LogicalName="Candela.crptPurchase3Inch.rpt" />
+    <EmbeddedResource Include="Candela.LCMemberCards.rpt" LogicalName="Candela.LCMemberCards.rpt" />
+    <EmbeddedResource Include="Candela.crptSt.rpt" LogicalName="Candela.crptSt.rpt" />
+    <EmbeddedResource Include="Candela.crptStrPharma.rpt" LogicalName="Candela.crptStrPharma.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerSaleSummary.rpt" LogicalName="Candela.rptCustomerSaleSummary.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomerOrderDetails.rpt" LogicalName="Candela.rptCustomerOrderDetails.rpt" />
+    <EmbeddedResource Include="Candela.rptProductAudit.rpt" LogicalName="Candela.rptProductAudit.rpt" />
+    <EmbeddedResource Include="Candela.LoyaltygiftCard.rpt" LogicalName="Candela.LoyaltygiftCard.rpt" />
+    <EmbeddedResource Include="Candela.rptSaleInvoiceCustomizeReport.rdlc" LogicalName="Candela.rptSaleInvoiceCustomizeReport.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5Inch.rdlc" LogicalName="Candela.rptInvoice5Inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithTagPriceAndDiscount.rdlc" LogicalName="Candela.rptInvoice3InchWithTagPriceAndDiscount.rdlc" />
+    <EmbeddedResource Include="Candela.RptCustomerReport3inch.rdlc" LogicalName="Candela.RptCustomerReport3inch.rdlc" />
+    <EmbeddedResource Include="Candela.rptCustomerSalesReport.rpt" LogicalName="Candela.rptCustomerSalesReport.rpt" />
+    <EmbeddedResource Include="Candela.rptSupplierPayment.rpt" LogicalName="Candela.rptSupplierPayment.rpt" />
+    <EmbeddedResource Include="Candela.rptPurchaseAndReturnLandscape.rpt" LogicalName="Candela.rptPurchaseAndReturnLandscape.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseOrder.rpt" LogicalName="Candela.crptPurchaseOrder.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseWithRacks.rpt" LogicalName="Candela.crptPurchaseWithRacks.rpt" />
+    <EmbeddedResource Include="Candela.rptWOSequence.rpt" LogicalName="Candela.rptWOSequence.rpt" />
+    <EmbeddedResource Include="Candela.rptPrintGiftCards.rpt" LogicalName="Candela.rptPrintGiftCards.rpt" />
+    <EmbeddedResource Include="Candela.rptCustomizeMembershipCards.rpt" LogicalName="Candela.rptCustomizeMembershipCards.rpt" />
+    <EmbeddedResource Include="Candela.POSDayEndClosing.rdlc" LogicalName="Candela.POSDayEndClosing.rdlc" />
+    <EmbeddedResource Include="Candela.rptKitchenSummary.rdlc" LogicalName="Candela.rptKitchenSummary.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5.35InchNPForABStore.rdlc" LogicalName="Candela.rptInvoice5.35InchNPForABStore.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchNPWithDiscPercnt.rdlc" LogicalName="Candela.rptInvoice5InchNPWithDiscPercnt.rdlc" />
+    <EmbeddedResource Include="Candela.rptinvoice3inchwithdiscountandCustomerLedger.rdlc" LogicalName="Candela.rptinvoice3inchwithdiscountandCustomerLedger.rdlc" />
+    <EmbeddedResource Include="Candela.rptA4CustomInvoice.rdlc" LogicalName="Candela.rptA4CustomInvoice.rdlc" />
+    <EmbeddedResource Include="Candela.crptPurchaseNew.rpt" LogicalName="Candela.crptPurchaseNew.rpt" />
+    <EmbeddedResource Include="Candela.rptRevenueOtherIncome.rpt" LogicalName="Candela.rptRevenueOtherIncome.rpt" />
+    <EmbeddedResource Include="Candela.rptSaleInvoicesWithFBRInfo.rpt" LogicalName="Candela.rptSaleInvoicesWithFBRInfo.rpt" />
+    <EmbeddedResource Include="Candela.rptSalesExporter.rpt" LogicalName="Candela.rptSalesExporter.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseReturn.rpt" LogicalName="Candela.crptPurchaseReturn.rpt" />
+    <EmbeddedResource Include="Candela.crptPurchaseOrderNewWitOutCost.rpt" LogicalName="Candela.crptPurchaseOrderNewWitOutCost.rpt" />
+    <EmbeddedResource Include="Candela.rptProductCostSheetDetail.rpt" LogicalName="Candela.rptProductCostSheetDetail.rpt" />
+    <EmbeddedResource Include="Candela.crptStrNew.rpt" LogicalName="Candela.crptStrNew.rpt" />
+    <EmbeddedResource Include="Candela.crptStr3inch.rpt" LogicalName="Candela.crptStr3inch.rpt" />
+    <EmbeddedResource Include="Candela.BatchRegister.rpt" LogicalName="Candela.BatchRegister.rpt" />
+    <EmbeddedResource Include="Candela.rptInvoice5InchNP.rdlc" LogicalName="Candela.rptInvoice5InchNP.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoiceA4ForRoyalBedlinen.rdlc" LogicalName="Candela.rptInvoiceA4ForRoyalBedlinen.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice4.45InchForCitiCenter.rdlc" LogicalName="Candela.rptInvoice4.45InchForCitiCenter.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPrice--With-full-Product-Name-.rdlc" LogicalName="Candela.rptInvoice3InchWithPriceQtyTax_WithTagPrice (With full Product Name).rdlc" />
+    <EmbeddedResource Include="Candela.rptsaleinvoice-Arabic-.rdlc" LogicalName="Candela.rptsaleinvoice(Arabic).rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoiceMAzam.rdlc" LogicalName="Candela.rptSaleInvoiceMAzam.rdlc" />
+    <EmbeddedResource Include="Candela.3inchDualInvoiceForMalaysia.rdlc" LogicalName="Candela.3inchDualInvoiceForMalaysia.rdlc" />
+    <EmbeddedResource Include="Candela.rptSaleInvoice-Service-Sales-Corporation-Private--Limited-.rdlc" LogicalName="Candela.rptSaleInvoice(Service Sales Corporation(Private) Limited).rdlc" />
+    <EmbeddedResource Include="Candela.SaleInV5Inches_ForLCPoints.rdlc" LogicalName="Candela.SaleInV5Inches_ForLCPoints.rdlc" />
+    <EmbeddedResource Include="Candela.rptInvoice3inchwithPriceQtyLC-SapphireNew-.rdlc" LogicalName="Candela.rptInvoice3inchwithPriceQtyLC(SapphireNew).rdlc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Janus.Windows.Common.v3"><HintPath>..\..\extracted\Janus.Windows.Common.v3.DLL</HintPath></Reference>
+    <Reference Include="Janus.Windows.UI.v3"><HintPath>..\..\extracted\Janus.Windows.UI.v3.dll</HintPath></Reference>
+    <Reference Include="Janus.Windows.GridEX.v3">
+      <HintPath>..\..\extracted\Janus.Windows.GridEX.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Data" />
+    <ProjectReference Include="..\Utility\Utility.csproj" />
+    <ProjectReference Include="..\Model\Model.csproj" />
+    <ProjectReference Include="..\SMSUtility\SMSUtility.csproj" />
+    <ProjectReference Include="..\DAL\DAL.csproj" />
+    <Reference Include="Microsoft.ReportViewer.WinForms">
+      <HintPath>..\..\extracted\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="C1.Win.C1TrueDBGrid.2">
+      <HintPath>..\..\extracted\C1.Win.C1TrueDBGrid.2.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine">
+      <HintPath>..\..\extracted\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="CrystalDecisions.Shared">
+      <HintPath>..\..\extracted\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource">
+      <HintPath>..\..\extracted\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="Phychips.Driver">
+      <HintPath>..\..\extracted\Phychips.Driver.dll</HintPath>
+    </Reference>
+    <Reference Include="Phychips.Helper">
+      <HintPath>..\..\extracted\Phychips.Helper.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms">
+      <HintPath>..\..\extracted\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.PointOfService">
+      <HintPath>..\..\extracted\Microsoft.PointOfService.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="Microsoft.SqlServer.Smo">
+      <HintPath>..\..\extracted\Microsoft.SqlServer.Smo.dll</HintPath>
+    </Reference>
+    <Reference Include="Sap.Data.Hana.v4.5">
+      <HintPath>..\..\extracted\Sap.Data.Hana.v4.5.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Services">
+    </Reference>
+    <Reference Include="Microsoft.Web.Services3">
+      <HintPath>..\..\extracted\Microsoft.Web.Services3.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Management" />
+    <Reference Include="Janus.Data.v3">
+      <HintPath>..\..\extracted\Janus.Data.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\extracted\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Neodynamic.SDK.Barcode">
+      <HintPath>..\..\extracted\Neodynamic.SDK.Barcode.dll</HintPath>
+    </Reference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj" />
+    <Reference Include="MessageBoxManager">
+      <HintPath>..\..\extracted\MessageBoxManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data">
+    </Reference>
+    <Reference Include="Phychips.RCP">
+      <HintPath>..\..\extracted\Phychips.RCP.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagingToolkit.QRCode">
+      <HintPath>..\..\extracted\MessagingToolkit.QRCode.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>..\..\extracted\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="JsonFx.Json">
+      <HintPath>..\..\extracted\JsonFx.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="Microsoft.SqlServer.ConnectionInfo">
+      <HintPath>..\..\extracted\Microsoft.SqlServer.ConnectionInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="Oracle.ManagedDataAccess">
+      <HintPath>..\..\extracted\Oracle.ManagedDataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AxWMPLibShim\AxWMPLibShim.csproj" />
+  </ItemGroup>
+</Project>
+
+

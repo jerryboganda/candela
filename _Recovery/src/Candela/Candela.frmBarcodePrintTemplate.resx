@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="grdLableFields_DesignTimeLayout.LayoutString" xml:space="preserve"><value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="bpDetailID"&gt;&lt;Caption&gt;bpDetailID&lt;/Caption&gt;&lt;DataMember&gt;bpDetailID&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;bpDetailID&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column0&gt;&lt;Column1 ID="Sr"&gt;&lt;Caption&gt;Sr#&lt;/Caption&gt;&lt;DataMember&gt;Sr&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;Key&gt;Sr&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;30&lt;/Width&gt;&lt;/Column1&gt;&lt;Column2 ID="bpPrintOnLabel"&gt;&lt;Caption&gt;Print&lt;/Caption&gt;&lt;CellToolTip&gt;UseHeaderToolTip&lt;/CellToolTip&gt;&lt;ColumnType&gt;CheckBox&lt;/ColumnType&gt;&lt;DataMember&gt;bpPrintOnLabel&lt;/DataMember&gt;&lt;EditType&gt;CheckBox&lt;/EditType&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderToolTip&gt;By checking this check, Allow to print on Label.&lt;/HeaderToolTip&gt;&lt;Key&gt;bpPrintOnLabel&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;Width&gt;40&lt;/Width&gt;&lt;/Column2&gt;&lt;Column3 ID="bpLabelField"&gt;&lt;Caption&gt;Label Field&lt;/Caption&gt;&lt;DataMember&gt;bpLabelField&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;Key&gt;bpLabelField&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;Width&gt;120&lt;/Width&gt;&lt;/Column3&gt;&lt;Column4 ID="bpXPosition"&gt;&lt;Caption&gt;X&lt;/Caption&gt;&lt;CellToolTip&gt;UseHeaderToolTip&lt;/CellToolTip&gt;&lt;DataMember&gt;bpXPosition&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderToolTip&gt;The starting point of the Field along the X direction (Horizental), given in Millimeter.&lt;/HeaderToolTip&gt;&lt;InputMask&gt;General2&lt;/InputMask&gt;&lt;Key&gt;bpXPosition&lt;/Key&gt;&lt;MaxLength&gt;7&lt;/MaxLength&gt;&lt;Position&gt;4&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;50&lt;/Width&gt;&lt;/Column4&gt;&lt;Column5 ID="bpYPosition"&gt;&lt;Caption&gt;Y&lt;/Caption&gt;&lt;CellToolTip&gt;UseHeaderToolTip&lt;/CellToolTip&gt;&lt;DataMember&gt;bpYPosition&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderToolTip&gt;The starting point of the Field along the Y direction (Vertical), given in Millimeter.&lt;/HeaderToolTip&gt;&lt;InputMask&gt;General2&lt;/InputMask&gt;&lt;Key&gt;bpYPosition&lt;/Key&gt;&lt;MaxLength&gt;7&lt;/MaxLength&gt;&lt;Position&gt;5&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;50&lt;/Width&gt;&lt;/Column5&gt;&lt;Column6 ID="bpFont"&gt;&lt;Caption&gt;Font&lt;/Caption&gt;&lt;DataMember&gt;bpFont&lt;/DataMember&gt;&lt;EditType&gt;DropDownList&lt;/EditType&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;Key&gt;bpFont&lt;/Key&gt;&lt;Position&gt;6&lt;/Position&gt;&lt;Width&gt;55&lt;/Width&gt;&lt;HasValueList&gt;True&lt;/HasValueList&gt;&lt;/Column6&gt;&lt;Column7 ID="bpFontWidth"&gt;&lt;Caption&gt;Width&lt;/Caption&gt;&lt;CellToolTip&gt;UseHeaderToolTip&lt;/CellToolTip&gt;&lt;DataMember&gt;bpFontWidth&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderToolTip&gt;Use to sets up the magnification rate of text (character string) along the X direction (Horizental).&lt;/HeaderToolTip&gt;&lt;InputMask&gt;General0&lt;/InputMask&gt;&lt;Key&gt;bpFontWidth&lt;/Key&gt;&lt;MaxLength&gt;4&lt;/MaxLength&gt;&lt;Position&gt;7&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;55&lt;/Width&gt;&lt;/Column7&gt;&lt;Column8 ID="bpFontHeight"&gt;&lt;Caption&gt;Height&lt;/Caption&gt;&lt;CellToolTip&gt;UseHeaderToolTip&lt;/CellToolTip&gt;&lt;DataMember&gt;bpFontHeight&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderToolTip&gt;Use to sets up the magnification rate of text (character string) along the Y direction (Vorizental).&lt;/HeaderToolTip&gt;&lt;InputMask&gt;General0&lt;/InputMask&gt;&lt;Key&gt;bpFontHeight&lt;/Key&gt;&lt;MaxLength&gt;4&lt;/MaxLength&gt;&lt;Position&gt;8&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;61&lt;/Width&gt;&lt;UpDownMaximum&gt;0&lt;/UpDownMaximum&gt;&lt;/Column8&gt;&lt;Column9 ID="bpRotation"&gt;&lt;Caption&gt;Rotation&lt;/Caption&gt;&lt;DataMember&gt;bpRotation&lt;/DataMember&gt;&lt;EditType&gt;DropDownList&lt;/EditType&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;Key&gt;bpRotation&lt;/Key&gt;&lt;Position&gt;9&lt;/Position&gt;&lt;Width&gt;60&lt;/Width&gt;&lt;HasValueList&gt;True&lt;/HasValueList&gt;&lt;ValueList Collection="true" ElementName="Item"&gt;&lt;Item0 ID="0"&gt;&lt;Text&gt;0&lt;/Text&gt;&lt;Value&gt;0&lt;/Value&gt;&lt;/Item0&gt;&lt;Item1 ID="90"&gt;&lt;Text&gt;90&lt;/Text&gt;&lt;Value&gt;90&lt;/Value&gt;&lt;/Item1&gt;&lt;Item2 ID="180"&gt;&lt;Text&gt;180&lt;/Text&gt;&lt;Value&gt;180&lt;/Value&gt;&lt;/Item2&gt;&lt;Item3 ID="270"&gt;&lt;Text&gt;270&lt;/Text&gt;&lt;Value&gt;270&lt;/Value&gt;&lt;/Item3&gt;&lt;/ValueList&gt;&lt;/Column9&gt;&lt;Column10 ID="isBold"&gt;&lt;Caption&gt;Bold&lt;/Caption&gt;&lt;ColumnType&gt;CheckBox&lt;/ColumnType&gt;&lt;DataMember&gt;isBold&lt;/DataMember&gt;&lt;EditType&gt;CheckBox&lt;/EditType&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;Key&gt;isBold&lt;/Key&gt;&lt;Position&gt;10&lt;/Position&gt;&lt;Width&gt;58&lt;/Width&gt;&lt;/Column10&gt;&lt;Column11 ID="bpFieldWidth"&gt;&lt;Caption&gt;Width&lt;/Caption&gt;&lt;DataMember&gt;bpFieldWidth&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;InputMask&gt;General2&lt;/InputMask&gt;&lt;Key&gt;bpFieldWidth&lt;/Key&gt;&lt;MaxLength&gt;7&lt;/MaxLength&gt;&lt;Position&gt;11&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;55&lt;/Width&gt;&lt;/Column11&gt;&lt;Column12 ID="bpFieldHeight"&gt;&lt;Caption&gt;Height&lt;/Caption&gt;&lt;DataMember&gt;bpFieldHeight&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;InputMask&gt;General2&lt;/InputMask&gt;&lt;Key&gt;bpFieldHeight&lt;/Key&gt;&lt;MaxLength&gt;7&lt;/MaxLength&gt;&lt;Position&gt;12&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;55&lt;/Width&gt;&lt;/Column12&gt;&lt;Column13 ID="bpFieldLength"&gt;&lt;Caption&gt;Charcters&lt;/Caption&gt;&lt;CellToolTip&gt;UseHeaderToolTip&lt;/CellToolTip&gt;&lt;DataMember&gt;bpFieldLength&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderToolTip&gt;Use to sets up number of character to print.&lt;/HeaderToolTip&gt;&lt;InputMask&gt;General0&lt;/InputMask&gt;&lt;Key&gt;bpFieldLength&lt;/Key&gt;&lt;MaxLength&gt;3&lt;/MaxLength&gt;&lt;Position&gt;13&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;60&lt;/Width&gt;&lt;/Column13&gt;&lt;Column14 ID="bpPrefix"&gt;&lt;Caption&gt;Field Prefix&lt;/Caption&gt;&lt;CellToolTip&gt;UseHeaderToolTip&lt;/CellToolTip&gt;&lt;DataMember&gt;bpPrefix&lt;/DataMember&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderToolTip&gt;Use to print label before field value (e.g. RS: 1000)&lt;/HeaderToolTip&gt;&lt;Key&gt;bpPrefix&lt;/Key&gt;&lt;MaxLength&gt;10&lt;/MaxLength&gt;&lt;Position&gt;14&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;70&lt;/Width&gt;&lt;/Column14&gt;&lt;/Columns&gt;&lt;CellLayoutMode&gt;UseColumnSets&lt;/CellLayoutMode&gt;&lt;ColumnSets Collection="true" ElementName="ColumnSet"&gt;&lt;ColumnSet0&gt;&lt;ColumnCount&gt;3&lt;/ColumnCount&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;HeaderStyle&gt;&lt;Font&gt;Microsoft Sans Serif, 8.25pt, style=Bold&lt;/Font&gt;&lt;/HeaderStyle&gt;&lt;ColumnWidth0&gt;30&lt;/ColumnWidth0&gt;&lt;ColumnWidth1&gt;40&lt;/ColumnWidth1&gt;&lt;ColumnWidth2&gt;120&lt;/ColumnWidth2&gt;&lt;EntriesCount&gt;3&lt;/EntriesCount&gt;&lt;ColIndex0&gt;1&lt;/ColIndex0&gt;&lt;Row0&gt;0&lt;/Row0&gt;&lt;Col0&gt;0&lt;/Col0&gt;&lt;RowSpan0&gt;1&lt;/RowSpan0&gt;&lt;ColSpan0&gt;1&lt;/ColSpan0&gt;&lt;ColIndex1&gt;2&lt;/ColIndex1&gt;&lt;Row1&gt;0&lt;/Row1&gt;&lt;Col1&gt;1&lt;/Col1&gt;&lt;RowSpan1&gt;1&lt;/RowSpan1&gt;&lt;ColSpan1&gt;1&lt;/ColSpan1&gt;&lt;ColIndex2&gt;3&lt;/ColIndex2&gt;&lt;Row2&gt;0&lt;/Row2&gt;&lt;Col2&gt;2&lt;/Col2&gt;&lt;RowSpan2&gt;1&lt;/RowSpan2&gt;&lt;ColSpan2&gt;1&lt;/ColSpan2&gt;&lt;/ColumnSet0&gt;&lt;ColumnSet1&gt;&lt;Caption&gt;Label Positions&lt;/Caption&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;HeaderStyle&gt;&lt;Font&gt;Microsoft Sans Serif, 8.25pt, style=Bold&lt;/Font&gt;&lt;/HeaderStyle&gt;&lt;ColumnWidth0&gt;50&lt;/ColumnWidth0&gt;&lt;ColumnWidth1&gt;50&lt;/ColumnWidth1&gt;&lt;EntriesCount&gt;2&lt;/EntriesCount&gt;&lt;ColIndex0&gt;4&lt;/ColIndex0&gt;&lt;Row0&gt;0&lt;/Row0&gt;&lt;Col0&gt;0&lt;/Col0&gt;&lt;RowSpan0&gt;1&lt;/RowSpan0&gt;&lt;ColSpan0&gt;1&lt;/ColSpan0&gt;&lt;ColIndex1&gt;5&lt;/ColIndex1&gt;&lt;Row1&gt;0&lt;/Row1&gt;&lt;Col1&gt;1&lt;/Col1&gt;&lt;RowSpan1&gt;1&lt;/RowSpan1&gt;&lt;ColSpan1&gt;1&lt;/ColSpan1&gt;&lt;/ColumnSet1&gt;&lt;ColumnSet2&gt;&lt;Caption&gt;Font Settings&lt;/Caption&gt;&lt;ColumnCount&gt;5&lt;/ColumnCount&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;HeaderStyle&gt;&lt;Font&gt;Microsoft Sans Serif, 8.25pt, style=Bold&lt;/Font&gt;&lt;/HeaderStyle&gt;&lt;ColumnWidth0&gt;55&lt;/ColumnWidth0&gt;&lt;ColumnWidth1&gt;55&lt;/ColumnWidth1&gt;&lt;ColumnWidth2&gt;61&lt;/ColumnWidth2&gt;&lt;ColumnWidth3&gt;60&lt;/ColumnWidth3&gt;&lt;ColumnWidth4&gt;58&lt;/ColumnWidth4&gt;&lt;EntriesCount&gt;5&lt;/EntriesCount&gt;&lt;ColIndex0&gt;6&lt;/ColIndex0&gt;&lt;Row0&gt;0&lt;/Row0&gt;&lt;Col0&gt;0&lt;/Col0&gt;&lt;RowSpan0&gt;1&lt;/RowSpan0&gt;&lt;ColSpan0&gt;1&lt;/ColSpan0&gt;&lt;ColIndex1&gt;7&lt;/ColIndex1&gt;&lt;Row1&gt;0&lt;/Row1&gt;&lt;Col1&gt;1&lt;/Col1&gt;&lt;RowSpan1&gt;1&lt;/RowSpan1&gt;&lt;ColSpan1&gt;1&lt;/ColSpan1&gt;&lt;ColIndex2&gt;8&lt;/ColIndex2&gt;&lt;Row2&gt;0&lt;/Row2&gt;&lt;Col2&gt;2&lt;/Col2&gt;&lt;RowSpan2&gt;1&lt;/RowSpan2&gt;&lt;ColSpan2&gt;1&lt;/ColSpan2&gt;&lt;ColIndex3&gt;9&lt;/ColIndex3&gt;&lt;Row3&gt;0&lt;/Row3&gt;&lt;Col3&gt;3&lt;/Col3&gt;&lt;RowSpan3&gt;1&lt;/RowSpan3&gt;&lt;ColSpan3&gt;1&lt;/ColSpan3&gt;&lt;ColIndex4&gt;10&lt;/ColIndex4&gt;&lt;Row4&gt;0&lt;/Row4&gt;&lt;Col4&gt;4&lt;/Col4&gt;&lt;RowSpan4&gt;1&lt;/RowSpan4&gt;&lt;ColSpan4&gt;1&lt;/ColSpan4&gt;&lt;/ColumnSet2&gt;&lt;ColumnSet3 ID="ColumnSet1"&gt;&lt;Key&gt;ColumnSet1&lt;/Key&gt;&lt;Caption&gt;Field Settings&lt;/Caption&gt;&lt;ColumnCount&gt;4&lt;/ColumnCount&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Center&lt;/HeaderLineAlignment&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;HeaderStyle&gt;&lt;FontBold&gt;True&lt;/FontBold&gt;&lt;/HeaderStyle&gt;&lt;ColumnWidth0&gt;55&lt;/ColumnWidth0&gt;&lt;ColumnWidth1&gt;55&lt;/ColumnWidth1&gt;&lt;ColumnWidth2&gt;60&lt;/ColumnWidth2&gt;&lt;ColumnWidth3&gt;70&lt;/ColumnWidth3&gt;&lt;EntriesCount&gt;4&lt;/EntriesCount&gt;&lt;ColIndex0&gt;11&lt;/ColIndex0&gt;&lt;Row0&gt;0&lt;/Row0&gt;&lt;Col0&gt;0&lt;/Col0&gt;&lt;RowSpan0&gt;1&lt;/RowSpan0&gt;&lt;ColSpan0&gt;1&lt;/ColSpan0&gt;&lt;ColIndex1&gt;12&lt;/ColIndex1&gt;&lt;Row1&gt;0&lt;/Row1&gt;&lt;Col1&gt;1&lt;/Col1&gt;&lt;RowSpan1&gt;1&lt;/RowSpan1&gt;&lt;ColSpan1&gt;1&lt;/ColSpan1&gt;&lt;ColIndex2&gt;13&lt;/ColIndex2&gt;&lt;Row2&gt;0&lt;/Row2&gt;&lt;Col2&gt;2&lt;/Col2&gt;&lt;RowSpan2&gt;1&lt;/RowSpan2&gt;&lt;ColSpan2&gt;1&lt;/ColSpan2&gt;&lt;ColIndex3&gt;14&lt;/ColIndex3&gt;&lt;Row3&gt;0&lt;/Row3&gt;&lt;Col3&gt;3&lt;/Col3&gt;&lt;RowSpan3&gt;1&lt;/RowSpan3&gt;&lt;ColSpan3&gt;1&lt;/ColSpan3&gt;&lt;/ColumnSet3&gt;&lt;/ColumnSets&gt;&lt;ColumnSetHeaderLines&gt;2&lt;/ColumnSetHeaderLines&gt;&lt;ColumnSetRowCount&gt;1&lt;/ColumnSetRowCount&gt;&lt;GroupCondition /&gt;&lt;/RootTable&gt;&lt;/GridEXLayoutData&gt;</value></data>
+  <data name="LogoBox.Image" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA6AYAAAL/2P/gABBKRklG
+AAEBAQBgAGAAAP/bAEMABAMDBAMDBAQDBAUEBAUGCgcGBgYGDQkKCAoPDRAQDw0PDhETGBQREhcS
+Dg8VHBUXGRkbGxsQFB0fHRofGBobGv/bAEMBBAUFBgUGDAcHDBoRDxEaGhoaGhoaGhoaGhoaGhoa
+GhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGv/AABEIAFEAUQMBIgACEQEDEQH/xAAf
+AAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEF
+EiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJ
+SlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEB
+AAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIy
+gQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNk
+ZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfI
+ycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APttmLsWYkk9SaSiiqAK
+KK4q28du/il9IurWKKDz2hWYOc5H3cjpyePxoA7WiuS1LxfcWPiu30ZLSJ4pWjBlLEMN3t0qHxT4
+7/sa8Gn6XbC8vRjfuztUnouByTQB2ROKaWrivDXjxtVvv7P1e1FndsSEK5Ck/wB0g8g12JagBS1M
+LUhNMLUCLH264/57P+dFVd1FAXL9FFFAwFeIa3bSyeItVkt8h4Z3lyOow3X8Ote315vpVuk/jjUY
+5l3RyeerD1B4NAmZr366v4y0e+HWTyN49GHBH5g1P4ST7Z40u7qf5nUzSDPYlsfyNUdP099N8VW1
+tIPmhu1XPqM8H8q0I3/4RbxbNJco32eQvyBnKNyCPXB/lTEN8dRi28UWd3D8shSNyR3ZWxn9K9IL
+d683v5R4q8T2/wBkVjAm1ckY+QHJJ9K9ELUDFLUwtSFqYWpCHZoqPNFAGvWRr2uf2HHbv5Hn+c+z
+G7bj3rWJrkvHA3QWH/XY/wAqCi/4g8Sf2G1uv2fzzMpP39uMYrJ1DWrDSLy3urfTY3uLmETNKHww
+3dRUXiuL7Zq9nAOT5Bx9eT/Sufkzf27SEf8AHrbRp/49j+tMR6Bd2thzqc9tG00aeYJCOeBkVmaf
+fWniuGVb2yQGEjCsdxwe4PGOlN1e8x4WjIPzTRRoPxHP6A1naGF0/W/IRlKzW69DkbtoP880hE0m
+r2uj3M1rommCXy/9cyZ7deeTxVyTxLEdIF/DEX+cI0ZbBU/WsrQZZYIdUmhi+0XG5fk7tknNRXuo
+nUdFnU28dusUyALH070wN3SdYl1QyeZaPbKqgqWOQ2fTitJmrJ0SW8e2C3sapGqKISO64+v0rSJp
+AO3Gio99FAG0WrD8R6ZNqsdutu0a+U5Y72xxWyWrnvFDGW3gtUbaZXLHnHCgmgbJLjS5ptegvt0f
+kRqFK7vm6Ht+NZ8Ph2WKy1CEPFvuGHl/NxgHPNV3vjbeVegn/SrIof8ArovFQ3G6zayCnBs4kkcZ
+6lmyaBGjd6Pc3Fhp9o0kQEB/enf19MfhTZPD4tb+2uNN2xxxsC4dzzz/AIVT1Ft1xqBB4M8JH5Vc
+8SsZFggRtpO6Q8/3RQAy50m8tryabSZ0jWfO5WOMZpr6G66SbSJ0aZpA7sTgVS1SUXLwShWcm1DZ
+U42nPX8Kt2zEz6gS+8m2T5vX5etAFvS4b223LezJLGFCxhTnGPwq+TWPoKotsWWJ0YgbnY5D9ela
+tAC7qKSigDYLVnXmmQX1zHNdZkWNSojI+U571dJphagDJOhQG1itmkdkilMinAzz2+lFzolvcyXM
+kxLPNjDY/wBXj0rTLVGWoAypNEjZJFM8mZCmTgZG0YFK2kRSSK93I90VQqPM+uc1olqjLZoAyjoc
+e1F+0S4VSnGOVJzintpSiZninkiVlClFxggDFaGfSkoAq2Vl9iQoJnkTsG6L9KtUUUAFFLg+h/Ki
+gDY1D/j8n/3zVQ96KKAGN2ph6UUUARtTD0NFFACUUUUAFKOo+tFFAHW0UUUAf//ZCw==</value></data><data name="ImageList.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAu
+MC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAA
+ACZTeXN0ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkD
+AAAADwMAAABmCQAAAk1TRnQBSQFMAgEBAgEAAdQBAQHYAQEBEAEAARABAAT/AQkBEAj/AUIBTQE2
+AQQGAAE2AQQCAAEoAwABQAMAARADAAEBAQABCAYAAQQYAAGAAgABgAMAAoABAAGAAwABgAEAAYAB
+AAKAAgADwAEAAcAB3AHAAQAB8AHKAaYBAAEzBQABMwEAATMBAAEzAQACMwIAAxYBAAMcAQADIgEA
+AykBAANVAQADTQEAA0IBAAM5AQABgAF8Af8BAAJQAf8BAAGTAQAB1gEAAf8B7AHMAQABxgHWAe8B
+AAHWAucBAAGQAakBrQIAAf8BMwMAAWYDAAGZAwABzAIAATMDAAIzAgABMwFmAgABMwGZAgABMwHM
+AgABMwH/AgABZgMAAWYBMwIAAmYCAAFmAZkCAAFmAcwCAAFmAf8CAAGZAwABmQEzAgABmQFmAgAC
+mQIAAZkBzAIAAZkB/wIAAcwDAAHMATMCAAHMAWYCAAHMAZkCAALMAgABzAH/AgAB/wFmAgAB/wGZ
+AgAB/wHMAQABMwH/AgAB/wEAATMBAAEzAQABZgEAATMBAAGZAQABMwEAAcwBAAEzAQAB/wEAAf8B
+MwIAAzMBAAIzAWYBAAIzAZkBAAIzAcwBAAIzAf8BAAEzAWYCAAEzAWYBMwEAATMCZgEAATMBZgGZ
+AQABMwFmAcwBAAEzAWYB/wEAATMBmQIAATMBmQEzAQABMwGZAWYBAAEzApkBAAEzAZkBzAEAATMB
+mQH/AQABMwHMAgABMwHMATMBAAEzAcwBZgEAATMBzAGZAQABMwLMAQABMwHMAf8BAAEzAf8BMwEA
+ATMB/wFmAQABMwH/AZkBAAEzAf8BzAEAATMC/wEAAWYDAAFmAQABMwEAAWYBAAFmAQABZgEAAZkB
+AAFmAQABzAEAAWYBAAH/AQABZgEzAgABZgIzAQABZgEzAWYBAAFmATMBmQEAAWYBMwHMAQABZgEz
+Af8BAAJmAgACZgEzAQADZgEAAmYBmQEAAmYBzAEAAWYBmQIAAWYBmQEzAQABZgGZAWYBAAFmApkB
+AAFmAZkBzAEAAWYBmQH/AQABZgHMAgABZgHMATMBAAFmAcwBmQEAAWYCzAEAAWYBzAH/AQABZgH/
+AgABZgH/ATMBAAFmAf8BmQEAAWYB/wHMAQABzAEAAf8BAAH/AQABzAEAApkCAAGZATMBmQEAAZkB
+AAGZAQABmQEAAcwBAAGZAwABmQIzAQABmQEAAWYBAAGZATMBzAEAAZkBAAH/AQABmQFmAgABmQFm
+ATMBAAGZATMBZgEAAZkBZgGZAQABmQFmAcwBAAGZATMB/wEAApkBMwEAApkBZgEAA5kBAAKZAcwB
+AAKZAf8BAAGZAcwCAAGZAcwBMwEAAWYBzAFmAQABmQHMAZkBAAGZAswBAAGZAcwB/wEAAZkB/wIA
+AZkB/wEzAQABmQHMAWYBAAGZAf8BmQEAAZkB/wHMAQABmQL/AQABzAMAAZkBAAEzAQABzAEAAWYB
+AAHMAQABmQEAAcwBAAHMAQABmQEzAgABzAIzAQABzAEzAWYBAAHMATMBmQEAAcwBMwHMAQABzAEz
+Af8BAAHMAWYCAAHMAWYBMwEAAZkCZgEAAcwBZgGZAQABzAFmAcwBAAGZAWYB/wEAAcwBmQIAAcwB
+mQEzAQABzAGZAWYBAAHMApkBAAHMAZkBzAEAAcwBmQH/AQACzAIAAswBMwEAAswBZgEAAswBmQEA
+A8wBAALMAf8BAAHMAf8CAAHMAf8BMwEAAZkB/wFmAQABzAH/AZkBAAHMAf8BzAEAAcwC/wEAAcwB
+AAEzAQAB/wEAAWYBAAH/AQABmQEAAcwBMwIAAf8CMwEAAf8BMwFmAQAB/wEzAZkBAAH/ATMBzAEA
+Af8BMwH/AQAB/wFmAgAB/wFmATMBAAHMAmYBAAH/AWYBmQEAAf8BZgHMAQABzAFmAf8BAAH/AZkC
+AAH/AZkBMwEAAf8BmQFmAQAB/wKZAQAB/wGZAcwBAAH/AZkB/wEAAf8BzAIAAf8BzAEzAQAB/wHM
+AWYBAAH/AcwBmQEAAf8CzAEAAf8BzAH/AQAC/wEzAQABzAH/AWYBAAL/AZkBAAL/AcwBAAJmAf8B
+AAFmAf8BZgEAAWYC/wEAAf8CZgEAAf8BZgH/AQAC/wFmAQABIQEAAaUBAANfAQADdwEAA4YBAAOW
+AQADywEAA7IBAAPXAQAD3QEAA+MBAAPqAQAD8QEAA/gBAAHwAfsB/wEAAaQCoAEAA4ADAAH/AgAB
+/wMAAv8BAAH/AwAB/wEAAf8BAAL/AgAD/wYAAYUB8AP/AfcBoQYAAqEBhQZmAYUCoSUAAaEB/wG8
+AYsDZgGuAf8B7wQAAqEBBAhmAQQCoSMAAaEB/wOLAmYBbAJmAbUB8wIAAqEEZgGuAewBrgVmAqEh
+AAGhAf8EiwH0Af8BrgFsAmYBtQHvAQABoQEEBGYB8AH/AfMFZgEEAaEhAAG8AZEBrgOLAfEB/wFs
+AYsBbAJmAf8CoQVmAfAB/wHzBmYBhSEAAf8BiwSuAYsBZgOLAWwBZgGuAfcBBAVmAa4B7AGuBmYB
+BCEAAfIBtASuAbwB/wFsAosCbAFmAf8HZgG8CGYhAAHwArUBtAOuAv8DiwFsAWYB/wdmAfMIZiEA
+AfEBuwO1Aq4BvAH/AfQDiwFmAf8HZgHxAfQBbAZmIQAB/wO7AbUBtAG1Aa4C/wGuA4sB8ARmAW0C
+rgFmAf8B8QGuBWYhAAH/AwkB8wH/ApEC/wGRAq4BvAGFAQQDZgHvAv8BbQL/AQcEZgEEIQABhQH0
+AgkBkQX/AZEBtAGRAf8BAAGhA2YB7wH/AQcB6gL/AQcEZgGFIgAB8AHyAgkB7QG8AfEB7wGRArUB
+/wGhAQABoQEEAmYBrgHxAQcB7wH/AfMBrgNmAQQBoSMAAfAB9AEJAbwCCQG7AbUBBwH/AaECAAKh
+AQQCZgGuA+wBrgRmAqEkAAGFAv8B8wHyAfQB/wG8AaEEAAKhAQQIZgEEAqEzAAKhAYUBBAVmAYUC
+oSIAAUIBTQE+BwABPgMAASgDAAFAAwABEAMAAQEBAAEBBQABgBcAA/8BAAH4AQ8BwAEDBAAB4AEH
+AYABAQQAAcABAwYAAYABAQYAAYAHAAGABwABgAcAAYAHAAGABwABgAcAAYAHAAGAAQEGAAHAAQEG
+AAHgAQMGAAHwAQcBgAEBBAAC/wHAAQMaAAs=</value></data></root>
